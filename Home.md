@@ -1,1 +1,2 @@
-Welcome to the GDP-group1 wiki!
+## # Welcome to the GDP-group1 wiki!
+**Link to About the Developers Page** : [https://github.com/S530489/GDP-group1/wiki/About-the-Developers](https://github.com/S530489/GDP-group1/wiki/About-the-Developers)
