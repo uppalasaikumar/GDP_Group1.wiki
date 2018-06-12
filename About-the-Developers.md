@@ -16,3 +16,7 @@
 **Link to GitHub:** https://github.com/hemapaladugu
 
 **Strengths and Interests in Computing:** I am Hema Chaudary Paladugu. I am from Vijayawada, a city in south eastern state of India. My Strengths are quick learning and adaptability. I am interested in front end technologies like web development (HTML, CS, JS). I need to improve my skills in database and python. I have programming experience in Java & C languages. technologies.
+
+# Rohith Kumar Agiru
+**GitHub Username:** rohithagiru
+**Strengths and Interests in Computing:** Experienced in developing an Android application and programming in java. A basic knowledge in python programming. I am interested in the User interface design using react and angular js.
