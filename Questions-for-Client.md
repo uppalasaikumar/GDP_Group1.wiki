@@ -1,0 +1,1 @@
+1. If you take the measurements of an individual for the current play do you want to continue the same measurements for the person for the next play?   
