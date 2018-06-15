@@ -2,4 +2,4 @@ Costume designers make the look of each character by designing clothes and acces
 
 The designer assigns the materials required for the person’s costume based on their play. When the student organizers start shopping for a certain individual, the materials required for the person are available but not the associated sizes for the materials. There are no access rights for staff members, designers, and organizers which gives access for each individual to modify the information. There are no dashboards to display the monthly events and deadlines for each project. 
 
-The shapes, colors, and textures that a costume designer chooses make an immediate and powerful visual statement to the audience.
+
