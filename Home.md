@@ -6,3 +6,7 @@
 **Link to Questions for client** : [https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
 
 **Link to Functional Requirements List** : [https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
+
+
+**Link to Project Charter Page** : 
+[https://github.com/S530489/GDP_Group1/wiki/Project-Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
