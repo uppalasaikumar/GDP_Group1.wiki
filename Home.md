@@ -4,3 +4,5 @@
 **Link to Problem Statement Page** : [https://github.com/S530489/GDP_Group1/wiki/Problem-Statement](https://github.com/S530489/GDP_Group1/wiki/Problem-Statement)
 
 **Link to Questions for client** : [https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
+
+**Link to Functional Requirements List ** : [https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
