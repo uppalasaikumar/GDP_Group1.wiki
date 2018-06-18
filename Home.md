@@ -7,6 +7,7 @@
 
 **Link to Functional Requirements List** : [https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
 
+**Link to List of proposed prototypes** : [https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes](https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes)
 
 **Link to Project Charter Page** : 
 [https://github.com/S530489/GDP_Group1/wiki/Project-Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
