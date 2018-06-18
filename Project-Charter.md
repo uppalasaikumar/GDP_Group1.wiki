@@ -1,22 +1,24 @@
+# Sample template for Charter
+
+
 Project Charter
 
-Project Title: 	
-Project Start Date:				Projected Finish Date: 
-Budget Information: 
-
-Project Manager: Name, phone, e-mail
-Project Objectives: 
-
-
-Main Project Success Criteria:
+Project Title: 	<br/>
+Project Start Date:<br/>				Projected Finish Date: <br/>
+Budget Information: <br/>
+Project Manager:<br/> Name, phone, e-mail
+Project Objectives: <br/>
 
 
-Approach:
+Main Project Success Criteria:<br/>
 
+
+Approach:<br/>
 
 
 
-Roles and Responsibilities
+
+Roles and Responsibilities<br/>
 Role	Name	Organization/
 Position	Contact Information
 			
