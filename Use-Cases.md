@@ -4,5 +4,11 @@
 
 **Activities:**<br/>
 * Sign in
-* Enter the details of the actor
-* Entering the measurements   
+* Access to organizers
+* Take measurements 
+* View Projects
+* Assigning materials
+* Shop materials
+* Design the costumes
+* View Progress
+* Sign out 
