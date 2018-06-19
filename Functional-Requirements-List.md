@@ -1,7 +1,7 @@
 Requirements
 
 Section/ Requirement ID 	Requirement Definition<br/>
-FR1.0. emsp	                        The system SHALL allow the user to sign up.<br/>
+FR1.0. &nbsp	                        The system SHALL allow the user to sign up.<br/>
 FR1.1	                        The system SHALL accept user credentials.<br/>
 FR1.1.1	                        The system SHALL allow the users to enter their measurements.<br/>
 FR1.1.2                         The system SHALL send authentication mail after sign up.<br/>
