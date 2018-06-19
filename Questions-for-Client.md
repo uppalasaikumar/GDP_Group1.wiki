@@ -4,4 +4,6 @@
 4. How did the customer get the information about the estimated time when the product is delivered?
 5. Is there any tracking feature available to the customers?
 6. Do you want the customers to edit the measurements any time before the development?
+7. Do the customers have the access to the website?
+8. How do you give the credentials for the customers? 
    
