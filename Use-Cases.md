@@ -12,3 +12,5 @@
 * Design the costumes
 * View Progress
 * Sign out 
+
+Rough sketch of use case diagram on paper 
