@@ -14,3 +14,4 @@
 * Sign out 
 
 Rough sketch of use case diagram on paper 
+![img_20180619_145231206](https://user-images.githubusercontent.com/31740161/41620932-d0839d6c-73d0-11e8-965e-7d6cb6aafc5d.jpg)
