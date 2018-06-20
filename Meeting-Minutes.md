@@ -6,4 +6,9 @@
 **Location:** Mary Linn Auditorium/Studio Theatre<br/>
 **Meeting Objective:**<br/>
 Tour of Stephi's office and her workplace. The main objective was to get to know about the existing working system and understand the problem in it. 
+**Meeting Notes/Discussion:**<br/>
+* The information regarding the measurements of a particular performer MAY pop up when selected.
+* The performers fill a form for the measurements they expect they have.
+* Another form is filled by the designer for the actual measurements of a performer when they visit the office.
+* Some paper work is done to know the particular body measurements for a costume(e.g: only torso measurements for the t-shirts). 
  
