@@ -11,7 +11,7 @@ FR1.1.5                         The system MAY provide subscription through user
 
 Requirements after first client meeting
 
-FR1.1.6                         The system SHALL provide access to the admin.<br/>
-FR1.1.7                         The system SHALL allow the user to enter their contact information.<br/>  
+FR1.1.6                        The system SHALL provide access to the admin.<br/>
+FR1.1.7                        The system SHALL allow the user to enter their contact information.<br/>
 FR1.1.8                        The system SHOULD allow access to student organizers.<br/>
 FR1.1.9                        The system SHOULD allow the admin to enter rental information.<br/>  
