@@ -1,4 +1,4 @@
-##First client meeting:##<br/>
+**Client Meeting - 1:<br/>**
 **Date:** 06/20/2018<br/>            
 **Meeting minutes:** 45 minutes<br/>
 **Start time:** 10:15 AM<br/>
@@ -12,7 +12,9 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * The information regarding the measurements of a particular performer MAY pop up when selected.
 * The performers fill a form for the measurements they expect they have.
 * Another form is filled by the designer for the actual measurements of a performer when they visit the office.
-* Some paper work is done to know the particular body measurements for a costume(e.g: only torso measurements for the t-shirts).<br/>
+* Some paper work is done to know the particular body measurements for a costume(e.g: only torso measurements for the t-shirts).
+* The designer and the student employees can modify the measurements.<br/>
+
 **Pre-Work for the meeting:**<br/>
 We have formed few question that are to be discussed with the client. 
  
