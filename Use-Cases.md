@@ -4,6 +4,7 @@
 
 **Activities:**<br/>
 * Sign in
+* Sending forms to performer
 * Access to organizers
 * Take measurements 
 * View Projects
