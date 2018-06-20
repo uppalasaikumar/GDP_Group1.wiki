@@ -13,3 +13,5 @@
 [https://github.com/S530489/GDP_Group1/wiki/Project-Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
 
 **Link to Use Cases** : [https://github.com/S530489/GDP_Group1/wiki/Use-Cases](https://github.com/S530489/GDP_Group1/wiki/Use-Cases)
+
+**Link to Meeting Minutes** :[https://github.com/S530489/GDP_Group1/wiki/Meeting-Minutes](https://github.com/S530489/GDP_Group1/wiki/Meeting-Minutes)
