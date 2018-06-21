@@ -16,5 +16,5 @@ FR1.1.7                        The system SHALL provide access to the admin.<br/
 FR1.1.8                        The system SHALL allow the user to enter their contact information.<br/>
 FR1.1.9                        The system SHALL be responsive to all devices.<br/>
 FR1.1.10                       The system SHOULD allow access to student organizers.<br/>
-FR1.1.11                       The system SHOULD allow the admin to enter rental information.<br/>  
+FR1.1.11                       The system SHOULD allow the admin to enter rental information.<br/> 
 FR1.1.12                       The system MAY provide tracking of costumes that are in process.<br/>
