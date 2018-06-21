@@ -1,8 +1,8 @@
-
 # Iteration 1  
 # # Requirements
 
-| **Section/ Requirement ID**   |    **Requirement Definition**                                           |<br/>
+| **Section/ Requirement ID**   |    **Requirement Definition**  |
+| ----------------------------- |-------------------------------:|                                          
 | FR1.0.	            |    The system SHALL allow the admin to sign in.                             |<br/>
 | FR1.1	                    |    The system SHALL accept user credentials.                                |<br/>
 | FR1.1.1	            |    The system SHALL allow the admin to enter the measurements.              |<br/>
@@ -14,8 +14,9 @@
 
 
  # # Requirements after first client meeting 
-                                                              
 
+| **Section/ Requirement ID**   |    **Requirement Definition**  |                                                              
+| ----------------------------- |-------------------------------:|
 | FR1.1.7                   |    The system SHALL provide access to the admin.                            |<br/>
 | FR1.1.8                   |    The system SHALL allow the user to enter their contact information.      |<br/>
 | FR1.1.9                   |    The system SHALL be responsive to all devices.                           |<br/>
