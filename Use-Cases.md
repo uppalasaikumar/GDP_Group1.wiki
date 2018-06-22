@@ -1,9 +1,21 @@
-**Title(Goal)**: Designer designs a costume for the performer according to the role in a play. <br/>
+Use Case: 1 Sign in
+--------------------------------------------------------------------------------------------------------
+**Title(Goal)**: Designer sign in to the account to perform the operations like sending forms. <br/>
 **Primary Actor**: Designer<br/>
 **Scope**: Stephi's office<br/>
-**Level**: Summary<br/>
-**Story**: The designer sends a measurement form containing the body measurements columns, role, name and a personal information form that contains about the information about the allergies, cloth specifications and other things to the performer. When the performer comes to the designer's office the measurements are taken by the designer to validated the measurements given by the performer. <br/>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Based on the role and the body measurements the designer and the student organizers start designing the costume for the performers. The designer assigns the material and the size required for the costume. The organizers can modify the measurements if required. <br/>  
+**Level**: Primary task<br/>
+**Story**: The designer sign in using the admin access credentials so that she can view the projects, send the measurement form to the performers.<br/>
+
+Use Case: 2 Access to organizers
+-------------------------------------------------------------------------------
+**Title(Goal)**: Designer can create organizers by giving them the login credentials. <br/>
+**Primary Actor**: Designer<br/>
+**Scope**: Stephi's office<br/>
+**Level**: Primary task<br/>
+**Story**: The designer creates the login credentials for the student organizers who work under her. By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer.<br/>
+
+Use Case: 2 View Projects
+-------------------------------------------------------------------------------
 
 **Actors:**<br/>
 * Designer
