@@ -14,12 +14,35 @@ Use Case: 2 Access to organizers
 **Level**: Primary task<br/>
 **Story**: The designer creates the login credentials for the student organizers who work under her. By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer.<br/>
 
-Use Case: 2 View Projects
+Use Case: 3 View Projects
 -------------------------------------------------------------------------------
+**Title(Goal)**: Designer can view the projects and the actors in the play with their respective measurements. <br/>
+**Primary Actor**: Designer, Student organizer<br/>
+**Scope**: Stephi's office<br/>
+**Level**: Sub Function<br/>
+**Story**: The designer and the student organizers can access the information of the performers based on the projects. The measurements of the individual actors would be displayed and only the required measurements can be check-boxed to design a costume for the play.<br/>
+
+Use Case: 4 Take Measurements
+-------------------------------------------------------------------------------
+**Title(Goal)**: Designer can view the projects and the actors in the play with their respective measurements. <br/>
+**Primary Actor**: Designer <br/>
+**Scope**: Stephi's office<br/>
+**Level**: Sub Function<br/>
+**Story**: The designer takes the measurements of a performer when he visits the office. The performer's costume is designed by the designer based on the role in the play and the measurements.<br/>
+
+Use Case: 5 Shop Materials
+-------------------------------------------------------------------------------
+**Title(Goal)**: The student organizers starts searching for the material based on the assigned costume by the designer . <br/>
+**Primary Actor**: Student Organiser <br/>
+**Scope**: Stephi's office<br/>
+**Level**: Primary task <br/>
+**Story**: The student organizers would have a list for the actors and the materials used for the play along with the respective measurements. They search for the materials based on the sizes assigned. <br/>
+
 
 **Actors:**<br/>
 * Designer
-* Student organizers<br/>
+* Student organizers
+* Performer<br/>
 
 **Activities:**<br/>
 * Sign in
@@ -31,6 +54,7 @@ Use Case: 2 View Projects
 * Shop materials
 * Design the costumes
 * View Progress
+* Fills measurement form
 * Sign out 
 
 Rough sketch of use case diagram on paper 
