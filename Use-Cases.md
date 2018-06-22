@@ -51,7 +51,7 @@ Use Case: 7 Design costume
 **Title(Goal)**: The designer designs the suitable costume for the role like the color combination, the accessories, foot ware and many more. <br/>
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office<br/>
-**Level**: Primary task <br/>
+**Level**: Summary <br/>
 **Story**: The designer designs the costume based the role of the performer in the play. The costume includes the accessories from head to toe.<br/>
 
 Use Case: 8 View Progress
@@ -64,12 +64,19 @@ Use Case: 8 View Progress
 
 Use Case: 9 Fill Measurement form
 -------------------------------------------------------------------------------
-**Title(Goal)**: The designer and the organizers can view the progress of the costume like is the costume ready or the materials are assigned to the costume. <br/>
-**Primary Actor**: Designer, Student organizer<br/>
+**Title(Goal)**: The performer is responsible to fill the personal information form <br/>
+**Primary Actor**: Performer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer.<br/>
+**Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume. <br/>
 
+Use Case: 10 Sign out
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer, organizers can sign out once the task is done <br/>
+**Primary Actor**: Designer, Organizer<br/>
+**Scope**: Stephi's office<br/>
+**Level**: Sub function <br/>
+**Story**: The designer and organizers can sign out once the tasks are completed.<br/>
 
 **Actors:**<br/>
 * Designer
@@ -93,6 +100,6 @@ Rough sketch of use case diagram on paper
 ![img_20180619_145231206](https://user-images.githubusercontent.com/31740161/41620932-d0839d6c-73d0-11e8-965e-7d6cb6aafc5d.jpg)
 
 The prototype of Use Case Diagram:
-![_blank uml 1](https://user-images.githubusercontent.com/31738776/41733896-f9ac885e-754a-11e8-8bbb-ef6fa36949d5.png)
+![group1_usecase - page 1](https://user-images.githubusercontent.com/31740161/41790794-56917484-7619-11e8-9414-710a004d0be6.png)
 
 Link to Lucid Chart to edit the use Case Diagram: [Click Here](https://www.lucidchart.com/documents/edit/941bf0fb-c194-48a9-ae9f-3e02fa18655b/0)
