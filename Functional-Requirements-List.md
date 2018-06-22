@@ -3,24 +3,30 @@
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  |
 | ----------------------------- |-------------------------------|                                          
-| FR1.0.	            |    The system SHALL allow the admin to sign in.                             |
-| FR1.1	                    |    The system SHALL accept user credentials.                                |<br/>
+| FR1.0                     |    The system SHALL allow the admin to sign in.                             |
+| FR1.1.0                   |    The system SHALL accept admin login credentials.                         |<br/>
 | FR1.1.1	            |    The system SHALL allow the admin to enter the measurements.              |<br/>
-| FR1.1.2                   |    The system SHALL NOT store user passwords in plain text.                 |<br/>
-| FR1.1.3	            |    The system SHOULD provide forget password functionality.                 |<br/>
+| FR1.1.2                   |    The system SHALL NOT store passwords in plain text.                      |<br/>
+| FR1.1.3	            |    The system SHOULD create forget password option in login page.           |<br/>
 | FR1.1.4                   |    The system MAY provide CAPTCHA as a security check while signing in.     |<br/>
 | FR1.1.5                   |    The system MAY save the user feedback.                                   |<br/>
-| FR1.1.6                   |    The system MAY provide subscription through user mails.                  |<br/>
 
-
- # # Requirements after first client meeting 
+ ## Requirements after first client meeting 
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  |                                                              
 | ----------------------------- |-------------------------------|
-| FR1.1.7                   |    The system SHALL provide access to the admin.                            |<br/>
-| FR1.1.8                   |    The system SHALL allow the user to enter their contact information.      |<br/>
-| FR1.1.9                   |    The system SHALL be responsive to all devices.                           |<br/>
-| FR1.1.10                  |    The system SHALL provide access to student organizers.                   |<br/>
-| FR1.1.11                  |    The system SHALL NOT provide access to the users.                        |<br/>
-| FR1.1.12                  |    The system SHOULD allow the admin to enter rental information.           |<br/>
-| FR1.1.13                  |    The system MAY provide tracking of costumes that are in process.         |<br/>
+| FR1.1.6                 |    The system SHALL allow the admin to create/read/update/delete the measurements.|<br/>
+| FR1.1.7                 |    The system SHALL allow the student organizers to create/read/update/delete the measurements.|<br/>
+| FR1.1.8                 |    The system SHALL allow the performer to enter their contact information. |<br/>
+| FR1.1.9                 |    The system SHALL be responsive to all devices.                           |<br/>
+| FR1.2.0                 |    The system SHALL provide login access to student organizers.             |<br/>
+| FR1.2.1                 |    The system SHALL allow to take only the required measurements of each individual.|<br/>
+| FR1.2.2                 |    The system SHALL NOT provide login access to the performers.             |<br/>
+| FR1.2.3                 |    The system SHOULD mail the personal info form to the customers.          |<br/>
+| FR1.2.4                 |    The system SHOULD allow the admin to enter rental information.           |<br/>
+| FR1.2.5                 |    The system SHOULD provide a measurement chart to the performers to know the sizes of the costume.|<br/>
+| FR1.2.6                 |    The system MAY provide tracking of costumes that are in process.         |<br/>
+| FR1.2.7                 |    The system MAY allow the performers to view the deadline.                |<br/>
+| FR1.2.8                 |    The system MAY display the projects in a monthly order based on the deadlines.|<br/>
+
+
