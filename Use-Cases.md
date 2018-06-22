@@ -38,6 +38,38 @@ Use Case: 5 Shop Materials
 **Level**: Primary task <br/>
 **Story**: The student organizers would have a list for the actors and the materials used for the play along with the respective measurements. They search for the materials based on the sizes assigned. <br/>
 
+Use Case: 6 Assign Materials
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer designs the suitable costume for the role and assigns the material for the actors. <br/>
+**Primary Actor**: Designer <br/>
+**Scope**: Stephi's office<br/>
+**Level**: Primary task <br/>
+**Story**: The designer assigns the material to a role based on the play and the designed costume. The material is assigned to an actors considering the personal information of the actors like allergic to materials, health issues. <br/>
+
+Use Case: 7 Design costume
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer designs the suitable costume for the role like the color combination, the accessories, foot ware and many more. <br/>
+**Primary Actor**: Designer <br/>
+**Scope**: Stephi's office<br/>
+**Level**: Primary task <br/>
+**Story**: The designer designs the costume based the role of the performer in the play. The costume includes the accessories from head to toe.<br/>
+
+Use Case: 8 View Progress
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer and the organizers can view the progress of the costume like is the costume ready or the materials are assigned to the costume. <br/>
+**Primary Actor**: Designer, Student organizer<br/>
+**Scope**: Stephi's office<br/>
+**Level**: Sub function <br/>
+**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer.<br/>
+
+Use Case: 9 Fill Measurement form
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer and the organizers can view the progress of the costume like is the costume ready or the materials are assigned to the costume. <br/>
+**Primary Actor**: Designer, Student organizer<br/>
+**Scope**: Stephi's office<br/>
+**Level**: Sub function <br/>
+**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer.<br/>
+
 
 **Actors:**<br/>
 * Designer
