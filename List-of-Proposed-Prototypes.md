@@ -1,23 +1,20 @@
 Prototype 1 done using moqups
 
-![](https://github.com/S530489/GDP_Group1/blob/master/List%20of%20prototypes/prototype1.PNG)
+![prototype1](https://user-images.githubusercontent.com/31738776/41791908-d022e24e-761c-11e8-87b1-ffefdd961885.PNG)
+![prototype2](https://user-images.githubusercontent.com/31738776/41791912-d6f6c14e-761c-11e8-97b9-a823f23dde04.PNG)
+![prototype3](https://user-images.githubusercontent.com/31738776/41791921-dd6365d2-761c-11e8-9d64-79ef47bb00e7.PNG)
+![prototype4](https://user-images.githubusercontent.com/31738776/41791923-de160eee-761c-11e8-8cc4-9af09a71e4b8.PNG)
+![prototype5](https://user-images.githubusercontent.com/31738776/41791925-e0419d1e-761c-11e8-8203-ea3c3e6686c1.PNG)
 
-![](https://github.com/S530489/GDP_Group1/blob/master/List%20of%20prototypes/prototype2.PNG)
-
-![](https://github.com/S530489/GDP_Group1/blob/master/List%20of%20prototypes/prototype3.PNG)
-
-![](https://github.com/S530489/GDP_Group1/blob/master/List%20of%20prototypes/prototype4.PNG)
-
-![prototype5](https://user-images.githubusercontent.com/31708244/41786852-3cc698ca-760c-11e8-8cbd-d4bbe0929dd4.PNG)
 
 Prototype 2 done using moqups:
 
-![pic1](https://user-images.githubusercontent.com/31740161/41741255-2edd5b6a-7560-11e8-9192-d849a65b6586.JPG)
 
-![pic2](https://user-images.githubusercontent.com/31740161/41741258-33bc1ea0-7560-11e8-84a6-993a52092a18.JPG)
+![home page prototype 2](https://user-images.githubusercontent.com/31738776/41792130-6fb9a144-761d-11e8-8968-35f9c9ebdabb.PNG)
+![login page prototype 2](https://user-images.githubusercontent.com/31738776/41792132-713bbe58-761d-11e8-815b-75cc9fd8c5c2.PNG)
+![newperformer page 2 prototype 2](https://user-images.githubusercontent.com/31738776/41792134-72ba588e-761d-11e8-9572-53040c284e43.PNG)
+![newperformer prototype 2](https://user-images.githubusercontent.com/31738776/41792139-76f6142e-761d-11e8-894b-b84daec18556.PNG)
+![performer list prototype 2](https://user-images.githubusercontent.com/31738776/41792142-7a051066-761d-11e8-9021-55b740d8121e.PNG)
+![project info page prototype 2](https://user-images.githubusercontent.com/31738776/41792146-7b352584-761d-11e8-9069-3f6016e6148b.PNG)
+![projects page prototype 2](https://user-images.githubusercontent.com/31738776/41792147-7c74e830-761d-11e8-8078-e04f4216c18b.PNG)
 
-![pic3](https://user-images.githubusercontent.com/31740161/41741266-3651f8ec-7560-11e8-8640-35040cbeb401.JPG)
-
-![pic4](https://user-images.githubusercontent.com/31740161/41741278-3aef5f48-7560-11e8-91e3-b0aed70bf998.JPG)
-
-![pic5](https://user-images.githubusercontent.com/31740161/41741283-3fefffde-7560-11e8-9cae-da1c38fa6bad.JPG)
