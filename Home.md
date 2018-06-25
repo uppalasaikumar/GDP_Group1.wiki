@@ -15,3 +15,5 @@
 **Link to Use Cases** : [https://github.com/S530489/GDP_Group1/wiki/Use-Cases](https://github.com/S530489/GDP_Group1/wiki/Use-Cases)
 
 **Link to Meeting Minutes** :[https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes)
+
+**Link to Non-functional Requirements List** :[https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List)
