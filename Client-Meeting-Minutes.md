@@ -14,8 +14,9 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * Another form is filled by the designer for the actual measurements of a performer when they visit the office.
 * Some paper work is done to know the particular body measurements for a costume(e.g: only torso measurements for the t-shirts).
 * The designer and the student employees can modify the measurements.
-* The students who do the project work can have a level-1 access to the information of the website.<br/>
+* The students who do the project work can have a level-1 access to the information of the website.
+* The shop members can take a photograph of the actor along with the measurements.<br/>
 
 **Pre-Work for the meeting:**<br/>
-We have formed few questions that are to be discussed with the client. 
+We have formed few questions that are to be discussed with the client. The questions are found here: [https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
  
