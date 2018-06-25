@@ -78,6 +78,14 @@ Use Case: 10 Sign out
 **Level**: Sub function <br/>
 **Story**: The designer and organizers can sign out once the tasks are completed.<br/>
 
+Use Case: 11 Create event
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer can create an event <br/>
+**Primary Actor**: Designer <br/>
+**Scope**: Stephi's office <br/>
+**Level**: Primary task <br/>
+**Story**: The designer creates an event by giving the information about the event, number of actors and date of the event.<br/>
+
 **Actors:**<br/>
 * Designer
 * Student organizers
