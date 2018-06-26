@@ -1,3 +1,4 @@
+Iteration 1
 Prototype 1 done using moqups
 
 ![prototype1](https://user-images.githubusercontent.com/31738776/41791908-d022e24e-761c-11e8-87b1-ffefdd961885.PNG)
@@ -17,4 +18,18 @@ Prototype 2 done using moqups:
 ![performer list prototype 2](https://user-images.githubusercontent.com/31738776/41792142-7a051066-761d-11e8-9021-55b740d8121e.PNG)
 ![project info page prototype 2](https://user-images.githubusercontent.com/31738776/41792146-7b352584-761d-11e8-9069-3f6016e6148b.PNG)
 ![projects page prototype 2](https://user-images.githubusercontent.com/31738776/41792147-7c74e830-761d-11e8-8078-e04f4216c18b.PNG)
+
+Iteration 2
+
+As per the client requirements, we need to create a pull list for students and designers. The pull list needs to be accessed from the database.
+1. We will be creating a pull list tab in the navigation bar whereby clicking it we get an option to select for student or designers. 
+2. In designer pull list we can add rows.
+3. After adding a row we need to select 
+* Production/play title
+* Performer name
+* Character name
+* Clothing item
+* color
+* size
+* notes
 
