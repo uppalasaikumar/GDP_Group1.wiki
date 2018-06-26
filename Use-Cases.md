@@ -86,6 +86,22 @@ Use Case: 11 Create event
 **Level**: Primary task <br/>
 **Story**: The designer creates an event by giving the information about the event, number of actors and date of the event.<br/>
 
+Use Case: 12 Create a Designer Pull List
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer can create a designer pull list that have the information about the actor and the role.<br/>
+**Primary Actor**: Designer <br/>
+**Scope**: Stephi's office <br/>
+**Level**: Primary task <br/>
+**Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role. The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list.<br/>
+
+Use Case: 12 Check-off items in Shop Pull List
+-------------------------------------------------------------------------------
+**Title(Goal)**: The student organizers can shop the materials based on the designer pull list created by the designer.<br/>
+**Primary Actor**: Student Organizer <br/>
+**Scope**: Stephi's office <br/>
+**Level**: Primary task <br/>
+**Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not. <br/>
+
 **Actors:**<br/>
 * Designer
 * Student organizers
@@ -102,6 +118,8 @@ Use Case: 11 Create event
 * Design the costumes
 * View Progress
 * Fills measurement form
+* Create Designer's pull list
+* Check-off items in the Shop pull list
 * Sign out 
 
 Rough sketch of use case diagram on paper 
