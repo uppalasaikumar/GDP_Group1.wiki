@@ -18,4 +18,4 @@
 
 **Link to Non-functional Requirements List** :[https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List)
 
-**Link to Data Management Plan ** : [https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan](https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan)
+**Link to Data Management Plan** : [https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan](https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan)
