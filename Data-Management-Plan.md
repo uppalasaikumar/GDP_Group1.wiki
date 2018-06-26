@@ -14,6 +14,33 @@ Iteration 1
     * Contact Number
     * Profile Picture
 
+3.  There should be a table that contains performer Info which includes personal information and medication information
+    * Name of the performer
+    * Character Name
+    * Age
+    * Mail ID
+    * Address
+    * Contact Number
+    * Sample pictures
+    * Notes about Allergies
+    * Height
+    * color(Hair, Eye) 
+    * Corrective Eye wear
+    * Notes for medication
+    * Any suggestions
+
+4. There should be a table that contains the information about the performer which includes his/her general measurements.
+  
+    * cheast
+    * Waist
+    * Sleeve 
+    * Hip
+    * InSeam
+    * OutSeam
+    * Shoe Size
+    * Head
+
+   
 
 
 
