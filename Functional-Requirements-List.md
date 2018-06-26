@@ -29,4 +29,11 @@
 | FR1.2.7                 |    The system MAY allow the performers to view the deadline.                |<br/>
 | FR1.2.8                 |    The system MAY display the projects in a monthly order based on the deadlines.|<br/>
 
+## Iteration 2  
+## Requirements
+
+| **Section/ Requirement ID**   |    **Requirement Definition**  |
+| ----------------------------- |-------------------------------|                                          
+| FR2.0                     |    The system SHALL allow the admin/student organizers to create an event.|<br/>
+
 
