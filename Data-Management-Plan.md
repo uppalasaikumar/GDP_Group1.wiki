@@ -40,6 +40,21 @@ Iteration 1
     * Shoe Size
     * Head
 
+5.  There should be a table that contains the list of information for Pull List and Shop Pull List.
+     
+    * Production/Play title
+    * Performer Name
+    * Character Name 
+    * Clothing Item
+    * Color
+    * Size
+    * Notes
+    * Flag Box : This is True/False based upon the input from the organizers(Shop Pull list)
+
+6. There should be a table that contains all the information regarding the measurements. This information is entered by the designer.
+
+    * Complete Body measurements 
+   
    
 
 
