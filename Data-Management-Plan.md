@@ -55,7 +55,7 @@ Iteration 1
     * Complete Body measurements 
    
    
-
-
+ER diagram: 
+![er-diagram - page 1](https://user-images.githubusercontent.com/31740161/41988030-8d0b39c4-7a00-11e8-97b7-44f7be85cb74.png)
 
 
