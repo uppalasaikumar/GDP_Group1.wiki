@@ -20,3 +20,15 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 **Pre-Work for the meeting:**<br/>
 We have formed few questions that are to be discussed with the client. The questions are found here: [https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
  
+**Client Meeting - 2:<br/>**
+**Date:** 06/28/2018<br/>            
+**Meeting minutes:** 30 minutes <br/>
+**Start time:** 10:30 AM<br/>
+**End time:** 11:00 AM<br/>
+**Location:** Mary Linn Auditorium/Studio Theatre<br/>
+**Meeting Objective:**<br/>
+To clarify with the procedures used and what are the methods to be continued in the proposed project.<br/>
+**Attendees:**<br/>
+Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Agiru <br/>
+**Meeting Notes/Discussion:**<br/>
+*<br/>
