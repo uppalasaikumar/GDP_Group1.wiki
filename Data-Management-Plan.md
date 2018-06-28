@@ -63,4 +63,8 @@ By storing the information of designers and organizers we can provide the login 
 ER diagram: 
 ![er-diagram - page 1](https://user-images.githubusercontent.com/31740161/41988030-8d0b39c4-7a00-11e8-97b7-44f7be85cb74.png)
 
+## Summary of ER Diagram: 
+
+As a part of the first Iteration, we divide the data into 6 entities. They are DesignerPullList, GeneralMeasurement, MeasurementsDesignerForm, Performer, Project, Event.
+
 
