@@ -22,7 +22,7 @@ Prototype 2 done using moqups:
 Iteration 2
 
 As per the client requirements, we need to create a pull list for students and designers. The pull list needs to be accessed from the database.
-1. We will be creating a pull list tab in the navigation bar whereby clicking it we get an option to select for student or designers. 
+1. We will be creating a pull list tab in the navigation bar whereby clicking it we get an option to select it for student or designers. 
 2. In designer pull list we can add rows.
 3. After adding a row we need to select 
 * Production/play title
@@ -32,4 +32,6 @@ As per the client requirements, we need to create a pull list for students and d
 * color
 * size
 * notes
+4. All the items in the rows are drop-downs as the client need them are drop-downs. we pull the data from the database for these drop-downs.
 
+5. When designer logs in he/her only have the permission to create the designer pull list by clicking on the "Add Row" button.
