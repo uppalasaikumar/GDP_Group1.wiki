@@ -34,6 +34,17 @@
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  |
 | ----------------------------- |-------------------------------|                                          
-| FR2.0                     |    The system SHALL allow the admin/student organizers to create an event.|<br/>
+| FR2.0                     |    The system SHALL allow the designer/student organizers to create an event.|<br/>
+| FR2.1.0                   |    The system SHALL provide a predefined drop-down list while taking information of the performer.|<br/>
+| FR2.1.1                   |    The system SHALL provide a designer pull list.|<br/>
+| FR2.1.2                   |    The system SHALL allow the designer to give access codes to the student organizers.|<br/>
+| FR2.1.3                   |    The system SHOULD display the list of projects with pictures.|<br/>
+| FR2.1.4                   |    The system SHOULD provide a mini clock at the top of the page.|<br/>
+| FR2.1.5                   |    The system MAY provide instructions to get into the designers office.|<br/>
+
+
+
+
+
 
 
