@@ -31,4 +31,11 @@ To clarify with the procedures used and what are the methods to be continued in 
 **Attendees:**<br/>
 Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Agiru <br/>
 **Meeting Notes/Discussion:**<br/>
-*<br/>
+* The designer like to use spreadsheets for storing the measurements of the performer.
+* For retrieving the information regarding the measurements and personal information from the performers google sheets is not mandatory. We may use any other form to get the input from the performer.
+* Displaying the play along with the dates on the dashboard. The display of the play may be in form of list or pictures.
+* The designer wants a clock to be displayed on the website so that it would be easy for her to check the time rather than seeing it in her system.
+* The performers can only see the contact information about the designer.
+* The designer wants to add the information about the office by adding the images of her office so that it would be easy for the student organizers to check her office images.
+* While taking the measurements it would be helpful to the designer if the images are included for the body parts measurements.
+* Designer pull list would be done in spreadsheet.<br/>
