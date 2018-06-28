@@ -53,7 +53,12 @@ Iteration 1
 6. There should be a table that contains all the information regarding the measurements. This information is entered by the designer.
 
     * Complete Body measurements 
-   
+
+We need to store the information related to designers and organizers along with the encrypted password and access code for each user. The main part of the project is to store the data related to performers. We store the personal information of the performer along with medication and general measurements and the measurements that were taken by the designer.
+
+By storing the information of designers and organizers we can provide the login and sign up functionality along with the access permissions. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. We store the information related to plays/Events that gives makes the dashboard showing event information with deadlines.
+
+
    
 ER diagram: 
 ![er-diagram - page 1](https://user-images.githubusercontent.com/31740161/41988030-8d0b39c4-7a00-11e8-97b7-44f7be85cb74.png)
