@@ -35,3 +35,7 @@ As per the client requirements, we need to create a pull list for students and d
 4. All the items in the rows are drop-downs as the client need them are drop-downs. we pull the data from the database for these drop-downs.
 
 5. When designer logs in he/her only have the permission to create the designer pull list by clicking on the "Add Row" button.
+
+6. when student organizer logs in he/her do not have the permission to create the pull list. They can just use the pull list created by the designer and if they found an item on the pull list, they need to check the box beside it.
+
+7. By this, the designer can check for the pull list and if the item is not checked in the list, they can assign under design. 
