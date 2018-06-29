@@ -42,6 +42,8 @@ As per the client requirements, we need to create a pull list for students and d
 
 ## Working Prototype 1:
 
+### Save the part of HTML as PDF 
+
 1. As it is difficult to carry desktop to the storage area to find costumes, we need to take the hard copy of the Pull list. 
 
 2. In performers tab and measurements tab we need to have a "Save as PDF" feature for the Pull list and measurement form.
@@ -50,7 +52,13 @@ As per the client requirements, we need to create a pull list for students and d
 
 4. we are creating a working prototype of how we can implement the feature in the project.
 
+### ScreenShot of the web-page taking user Information: 
 
+![costume design](https://user-images.githubusercontent.com/31738776/42115093-3e394288-7bb7-11e8-8a35-f7b4f33f27c4.PNG)
+
+### ScreenShot of PDF file generated: 
+
+![costumedesignpdf](https://user-images.githubusercontent.com/31738776/42115095-408e334a-7bb7-11e8-9514-3ae51060a486.PNG)
 
 
 
