@@ -38,4 +38,19 @@ As per the client requirements, we need to create a pull list for students and d
 
 6. when student organizer logs in he/her do not have the permission to create the pull list. They can just use the pull list created by the designer and if they found an item on the pull list, they need to check the box beside it.
 
-7. By this, the designer can check for the pull list and if the item is not checked in the list, they can assign under design. 
+7. By this, the designer can check for the Pull list and if the item is not checked in the list, they can assign under design. 
+
+Working Prototype 1:
+
+1. As it is difficult to carry desktop to the storage area we need to take the print of the Pull list and carry. 
+
+2. In performers tab and measurements tab we need to have a "Save as PDF" feature for the Pull list and measurement form to carry the hard copy.
+
+3. we can make this feature by JavaScript using jspdf library.
+
+4. we are creating a working prototype of how we can implement the feature.
+
+
+
+
+
