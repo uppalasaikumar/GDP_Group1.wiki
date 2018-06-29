@@ -54,16 +54,19 @@
 
     * Complete Body measurements 
 
-## Summary:
+## Summary of Data we store:
 
 We need to store the information related to designers and organizers along with the encrypted password and access code for each user. The main part of the project is to store the data related to performers. We store the personal information of the performer along with medication and general measurements and the measurements that were taken by the designer.
 
-By storing the information of designers and organizers we can provide the login and sign up functionality along with the access permissions. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. We store the information related to plays/Events that gives makes the dashboard showing event information with deadlines.
+## Mapping of Functional Requirements to data:
 
-ER diagram: 
+1. By storing the information of designers and organizers we can provide the login and sign up functionality along with the access permissions. 
+2. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. 
+3.  We store the information related to plays/Events that makes the dashboard showing event information with deadlines.
+
+## ER diagram: 
 ![er-diagram](https://user-images.githubusercontent.com/31708244/42072155-b78fbac4-7b24-11e8-9c4f-fed5cc688144.jpeg)
 
 ## Summary of ER Diagram: 
 As a part of the first Iteration, we divide the data into 6 entities. They are DesignerPullList, GeneralMeasurement, MeasurementsDesignerForm, Performer, Project, Event.
-
 
