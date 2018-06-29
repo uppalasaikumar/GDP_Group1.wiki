@@ -70,4 +70,5 @@ We need to store the information related to designers and organizers along with 
 
 ## Summary of ER Diagram: 
 As a part of the first Iteration, we divide the data into 6 entities. They are DesignerPullList, GeneralMeasurement, MeasurementsDesignerForm, Performer, Project, Event.
+The Performer entity consists of all personal information related to the performer including medication information such as allergies and suggestion notes. The General measurements entity consists of all information measures of the performer, whereas measurementsDesignerform consists of all precise measurements taken by the designers. From these three entities, the designer will make the pull list and the data is stored in DesignerPullList entity. The event consists of all information related to upcoming events/plays. All the relations between the entities are shown in the ER-Diagram.
 
