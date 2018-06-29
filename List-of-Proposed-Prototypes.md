@@ -40,15 +40,15 @@ As per the client requirements, we need to create a pull list for students and d
 
 7. By this, the designer can check for the Pull list and if the item is not checked in the list, they can assign under design. 
 
-Working Prototype 1:
+## Working Prototype 1:
 
-1. As it is difficult to carry desktop to the storage area we need to take the print of the Pull list and carry. 
+1. As it is difficult to carry desktop to the storage area to find costumes, we need to take the hard copy of the Pull list. 
 
-2. In performers tab and measurements tab we need to have a "Save as PDF" feature for the Pull list and measurement form to carry the hard copy.
+2. In performers tab and measurements tab we need to have a "Save as PDF" feature for the Pull list and measurement form.
 
-3. we can make this feature by JavaScript using jspdf library.
+3. we can make this feature by JavaScript using "jspdf" library.
 
-4. we are creating a working prototype of how we can implement the feature.
+4. we are creating a working prototype of how we can implement the feature in the project.
 
 
 
