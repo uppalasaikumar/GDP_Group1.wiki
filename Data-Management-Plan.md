@@ -60,10 +60,8 @@ We need to store the information related to designers and organizers along with 
 
 By storing the information of designers and organizers we can provide the login and sign up functionality along with the access permissions. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. We store the information related to plays/Events that gives makes the dashboard showing event information with deadlines.
 
-
-   
 ER diagram: 
-![er-diagram - page 1](https://user-images.githubusercontent.com/31740161/41988030-8d0b39c4-7a00-11e8-97b7-44f7be85cb74.png)
+![er-diagram](https://user-images.githubusercontent.com/31708244/42072155-b78fbac4-7b24-11e8-9c4f-fed5cc688144.jpeg)
 
 ## Summary of ER Diagram: 
 As a part of the first Iteration, we divide the data into 6 entities. They are DesignerPullList, GeneralMeasurement, MeasurementsDesignerForm, Performer, Project, Event.
