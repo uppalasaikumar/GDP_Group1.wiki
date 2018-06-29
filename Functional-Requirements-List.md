@@ -30,18 +30,22 @@
 | FR1.2.8                 |    The system MAY display the projects in a monthly order based on the deadlines.|<br/>
 
 ## Iteration 2  
-## Requirements
+## Requirements after second client meeting
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  |
 | ----------------------------- |-------------------------------|                                          
 | FR2.0                     |    The system SHALL allow the designer/student organizers to create an event.|<br/>
 | FR2.1.0                   |    The system SHALL provide a predefined drop-down list while taking information of the performer.|<br/>
 | FR2.1.1                   |    The system SHALL provide a designer pull list.|<br/>
-| FR2.1.2                   |    The system SHALL allow the designer to give access codes to the student organizers.|<br/>
-| FR2.1.3                   |    The system SHOULD display the list of projects with pictures.|<br/>
-| FR2.1.4                   |    The system SHOULD provide a mini clock at the top of the page.|<br/>
-| FR2.1.5                   |    The system MAY provide instructions to get into the designers office.|<br/>
-
+| FR2.1.2                   |    The system SHALL allow the designer to upload a photo of performer while taking measurements.|<br/>
+| FR2.1.3                   |    The system SHALL allow the designer to give access codes to the student organizers.|<br/>
+| FR2.1.4                   |    The system SHOULD display the list of projects with pictures/text.|<br/>
+| FR2.1.5                   |    The system SHOULD provide a mini clock at the top of the page.|<br/>
+| FR2.1.6                   |    The system SHOULD allow the designer/student organizers to search by show/performer/month.|<br/>
+| FR2.1.7                   |    The system SHOULD allow the designer/student organizers to take body measurements separately(top & bottom) .|<br/>
+| FR2.1.8                   |    The system SHOULD provide a mini clock at the top of the page.|<br/>
+| FR2.1.9                   |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
+| FR2.2.0                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|<br/>
 
 
 
