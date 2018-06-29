@@ -94,13 +94,21 @@ Use Case: 12 Create a Designer Pull List
 **Level**: Primary task <br/>
 **Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role. The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list.<br/>
 
-Use Case: 12 Check-off items in Shop Pull List
+Use Case: 13 Check-off items in Shop Pull List
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers can shop the materials based on the designer pull list created by the designer.<br/>
 **Primary Actor**: Student Organizer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
 **Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not. <br/>
+
+Use Case: 14 Add a photograph of the performer
+-------------------------------------------------------------------------------
+**Title(Goal)**: The student organizers and designer can take photograph of the performer to embed it along with measurements.<br/>
+**Primary Actor**: Developer, Student Organizer <br/>
+**Scope**: Stephi's office <br/>
+**Level**: Sub-function <br/>
+**Story**: The designer and the student organizers can embed a picture of the performer so that it would be easy while designing the costume rather than imagining the performers who have same names. <br/>
 
 **Actors:**<br/>
 * Designer
@@ -120,6 +128,7 @@ Use Case: 12 Check-off items in Shop Pull List
 * Fills measurement form
 * Create Designer's pull list
 * Check-off items in the Shop pull list
+* Add photograph of the performer 
 * Sign out 
 
 Rough sketch of use case diagram on paper 
