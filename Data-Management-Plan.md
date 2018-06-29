@@ -63,6 +63,7 @@ We need to store the information related to designers and organizers along with 
 1. By storing the information of designers and organizers we can provide the login and sign up functionality along with the access permissions. 
 2. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. 
 3.  We store the information related to plays/Events that makes the dashboard showing event information with deadlines.
+4. The collecting the information of the performer we will provide the drop-down functionality in the designer pull list page.
 
 ## ER diagram: 
 ![er-diagram](https://user-images.githubusercontent.com/31708244/42072155-b78fbac4-7b24-11e8-9c4f-fed5cc688144.jpeg)
