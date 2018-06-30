@@ -9,6 +9,7 @@
 | NFR2.1                   |    Access controls                 | Designer and student organizers are given access to any customer details. |<br/>
 | NFR3                     |    ***Availability Concerns***       |  |<br/>
 | NFR3.1                   |    Easy Access                     |All the records of the costumes are available to the designer and student organizers only at event seasons.  |<br/>
+| NFR3.2                   |    Modify data                     |All the measurements of a performer can be modified by designer and student organizers but the lab students can only view them.  |<br/>
 | NFR4                     |    ***Accuracy Concerns***          | |<br/>
 | NFR4.1                   |    Data Accuracy               |All the data entered will be checked for accuracy (Phone numbers, DOB, measurements).  |<br/>
 |NRF5                      |***Backup and Recovery Concerns***      | |<br/>
