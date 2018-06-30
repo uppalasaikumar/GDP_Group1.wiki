@@ -7,6 +7,8 @@
 | NFR1.1                   |    Response Time                   | Modified data by designer/student organizers should be updated for all student organizers/designer accessing it within short period. |<br/>
 | NFR2                     |    ***Security Concerns***           |  |<br/>
 | NFR2.1                   |    Access controls                 | Designer and student organizers are given access to any customer details. |<br/>
+|  NFR2.2                  |    Access controls                 | Designer and student organizers are not given access to a change personal information of performers. |<br/>
+|  NFR2.3                    |  Secure Password                  | The password policy should be given at the time of sign up . |<br/>
 | NFR3                     |    ***Availability Concerns***       |  |<br/>
 | NFR3.1                   |    Easy Access                     |All the records of the costumes are available to the designer and student organizers only at event seasons.  |<br/>
 | NFR3.2                   |    Modify data                     |All the measurements of a performer can be modified by designer and student organizers but the lab students can only view them.  |<br/>
