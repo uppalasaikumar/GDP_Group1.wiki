@@ -2,6 +2,6 @@ Costume designers make the look of each character by designing clothes and acces
 
 The designer assigns the materials required for the person’s costume based on their play. When the student organizers start shopping for a certain individual, the materials required for the person are available but not the associated sizes for the materials. The designer creates a designer pull list with the material assigned to each actor in the play. This is a task with effort since the designer manually enters the sizes of performers from the size chart. There is a shop pull list that is in a paper format which contains the same columns as in the designer's pull list with an extra column for pulled which is a time waste. 
 
-There is no option to embed a photo for performer which would be a difficult thing for the designer to design a costume by imagining the performers face. There are no dashboards to display the monthly events and deadlines for each project. 
+There is no option to embed a photo for performer which would be a difficult thing for the designer to design a costume by imagining the performers face. There are no dashboards to display the monthly events and deadlines for each project. There is no clock in the designers office which makes some difficulty finding the time. There are no particular instructions to get into the designers office to meet her. 
 
 
