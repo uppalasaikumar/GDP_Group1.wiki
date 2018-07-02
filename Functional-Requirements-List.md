@@ -15,7 +15,7 @@
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  | **Use Case Mapping**|                                                             
 | ----------------------------- |-------------------------------|---------------------|     
-| FR1.1.6                 |    The system SHALL allow the admin to create/read/update/delete the measurements.|  [4](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#SignIn)  |<br/>
+| FR1.1.6                 |    The system SHALL allow the admin to create/read/update/delete the measurements.|  [4](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#TakeMeasurements)  |<br/>
 | FR1.1.7                 |    The system SHALL allow the student organizers to create/read/update/delete the measurements.|  4  |<br/>
 | FR1.1.8                 |    The system SHALL allow the performer to enter their contact information. |<br/>
 | FR1.1.9                 |    The system SHALL be responsive to all devices.                           |<br/>
