@@ -132,9 +132,6 @@ Use Case: 2 Access to organizers
 * Sign out 
 
 
-Rough sketch of use case diagram on paper 
-![img_20180619_145231206](https://user-images.githubusercontent.com/31740161/41620932-d0839d6c-73d0-11e8-965e-7d6cb6aafc5d.jpg)
-
 The prototype of Use Case Diagram:
 ![group1_usecase - page 1](https://user-images.githubusercontent.com/31740161/42106994-7e38d446-7b9b-11e8-8fe1-80e618a818bf.png)
 
