@@ -8,21 +8,11 @@
 
 ## **Design**
 
-
-* **Link to Use Cases** : 
-[https://github.com/S530489/GDP_Group1/wiki/Use-Cases](https://github.com/S530489/GDP_Group1/wiki/Use-Cases)
-
-* **Link to Functional Requirements List** : 
-[https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
-
-* **Link to Non-functional Requirements List** :
-[https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List](https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List)
-
-* **Link to Data Management Plan** : 
-[https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan](https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan)
-
-* **Link to List of proposed prototypes** : 
-[https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes](https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes)
+* [Use Cases](https://github.com/S530489/GDP_Group1/wiki/Use-Cases)
+* [Functional Requirements List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
+* [Non-Functional Requirements List](https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List)
+* [Data Management Plan](https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan)
+* [List of Proposed Prototypes](https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes)
 
 ## **Meeting Minutes**
 
