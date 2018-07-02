@@ -13,6 +13,7 @@
 * [Non-Functional Requirements List](https://github.com/S530489/GDP_Group1/wiki/Non-functional-Requirements-List)
 * [Data Management Plan](https://github.com/S530489/GDP_Group1/wiki/Data-Management-Plan)
 * [List of Proposed Prototypes](https://github.com/S530489/GDP_Group1/wiki/List-of-Proposed-Prototypes)
+* [UI Mockups](https://github.com/S530489/GDP_Group1/wiki/UI-mockups)
 
 ## **Meeting Minutes**
 
