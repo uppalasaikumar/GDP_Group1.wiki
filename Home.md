@@ -3,8 +3,7 @@
 ## **Project Information**
 
 
-* **Link to Project Charter Page** : 
-* [https://github.com/S530489/GDP_Group1/wiki/Project-Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
+* **Link to Project Charter Page** : [https://github.com/S530489/GDP_Group1/wiki/Project-Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
 
 * **Link to About the Developers Page** : [https://github.com/S530489/GDP-group1/wiki/About-the-Developers](https://github.com/S530489/GDP-group1/wiki/About-the-Developers)
 
