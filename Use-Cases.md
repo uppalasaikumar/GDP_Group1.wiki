@@ -110,6 +110,9 @@ Use Case: 2 Access to organizers
 **Level**: Primary task <br/>
 **Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not. <br/>
 
+**Usecase diagram:**<br>
+![shoppull list - page 1](https://user-images.githubusercontent.com/31740161/42186311-ce12ab40-7e11-11e8-9a31-61dbd7b54695.png)
+
 <a id="UploadPhoto"></a>Use Case: 14 Add a photograph of the performer
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers and designer can take photograph of the performer to embed it along with measurements.<br/>
