@@ -1,4 +1,4 @@
-# ## # Welcome to the GDP-group 1 wiki!
+# Welcome to the GDP-group 1 wiki!
 
 ## **Project Information**
 
