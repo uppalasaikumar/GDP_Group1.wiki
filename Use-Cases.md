@@ -14,7 +14,7 @@ Use Case: 2 Access to organizers
 **Level**: Primary task<br/>
 **Story**: The designer creates the login credentials for the student organizers who work under her. By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer.<br/>
 
-*Usecase diagram:*<br>
+**Usecase diagram:**<br>
 ![accesstoorganizers - page 1](https://user-images.githubusercontent.com/31740161/42186020-a0a090ba-7e10-11e8-986e-be37ca8dad10.png)
 
 <a id="ViewProjects"></a>Use Case: 3 View Projects
@@ -32,6 +32,8 @@ Use Case: 2 Access to organizers
 **Scope**: Stephi's office<br/>
 **Level**: Sub Function<br/>
 **Story**: The designer takes the measurements of a performer when he visits the office. The performer's costume is designed by the designer based on the role in the play and the measurements.<br/>
+**Usecase diagram:**<br>
+![takemeaurements - page 1](https://user-images.githubusercontent.com/31740161/42186125-00b73116-7e11-11e8-8b8a-3b482446c44e.png)
 
 <a id="ShopMaterials"></a>Use Case: 5 Shop Materials
 -------------------------------------------------------------------------------
