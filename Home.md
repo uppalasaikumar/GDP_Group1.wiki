@@ -16,12 +16,8 @@
 
 ## **Meeting Minutes**
 
-
-* **Link to Meeting Minutes** :
-[https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes)
-
-* **Link to Questions for client** : 
-[https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
+* [Meeting Minutes](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes)
+* [Questions for Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
 
 ## **Development**
 
