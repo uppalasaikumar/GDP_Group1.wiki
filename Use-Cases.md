@@ -1,4 +1,4 @@
-<a id="extension"></a>Use Case: 1 Sign in
+<a id="SignIn"></a>Use Case: 1 Sign in
 --------------------------------------------------------------------------------------------------------
 **Title(Goal)**: Designer sign in to the account to perform the operations like sending forms. <br/>
 **Primary Actor**: Designer<br/>
@@ -14,7 +14,7 @@ Use Case: 2 Access to organizers
 **Level**: Primary task<br/>
 **Story**: The designer creates the login credentials for the student organizers who work under her. By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer.<br/>
 
-Use Case: 3 View Projects
+<a id="ViewProjects"></a>Use Case: 3 View Projects
 -------------------------------------------------------------------------------
 **Title(Goal)**: Designer can view the projects and the actors in the play with their respective measurements. <br/>
 **Primary Actor**: Designer, Student organizer<br/>
@@ -22,7 +22,7 @@ Use Case: 3 View Projects
 **Level**: Sub Function<br/>
 **Story**: The designer and the student organizers can access the information of the performers based on the projects. The measurements of the individual actors would be displayed and only the required measurements can be check-boxed to design a costume for the play.<br/>
 
-Use Case: 4 Take Measurements
+<a id="TakeMeasurements"></a>Use Case: 4 Take Measurements
 -------------------------------------------------------------------------------
 **Title(Goal)**: Designer can view the projects and the actors in the play with their respective measurements. <br/>
 **Primary Actor**: Designer <br/>
@@ -30,7 +30,7 @@ Use Case: 4 Take Measurements
 **Level**: Sub Function<br/>
 **Story**: The designer takes the measurements of a performer when he visits the office. The performer's costume is designed by the designer based on the role in the play and the measurements.<br/>
 
-Use Case: 5 Shop Materials
+<a id="ShopMaterials"></a>Use Case: 5 Shop Materials
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers starts searching for the material based on the assigned costume by the designer . <br/>
 **Primary Actor**: Student Organiser <br/>
@@ -38,7 +38,7 @@ Use Case: 5 Shop Materials
 **Level**: Primary task <br/>
 **Story**: The student organizers would have a list for the actors and the materials used for the play along with the respective measurements. They search for the materials based on the sizes assigned. <br/>
 
-Use Case: 6 Assign Materials
+<a id="AssignMaterials"></a>Use Case: 6 Assign Materials
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer designs the suitable costume for the role and assigns the material for the actors. <br/>
 **Primary Actor**: Designer <br/>
@@ -46,7 +46,7 @@ Use Case: 6 Assign Materials
 **Level**: Primary task <br/>
 **Story**: The designer assigns the material to a role based on the play and the designed costume. The material is assigned to an actors considering the personal information of the actors like allergic to materials, health issues. <br/>
 
-Use Case: 7 Design costume
+<a id="DesignCostume"></a>Use Case: 7 Design costume
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer designs the suitable costume for the role like the color combination, the accessories, foot ware and many more. <br/>
 **Primary Actor**: Designer <br/>
@@ -54,7 +54,7 @@ Use Case: 7 Design costume
 **Level**: Summary <br/>
 **Story**: The designer designs the costume based the role of the performer in the play. The costume includes the accessories from head to toe.<br/>
 
-Use Case: 8 View Progress
+<a id="ViewProgress"></a>Use Case: 8 View Progress
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer and the organizers can view the progress of the costume like is the costume ready or the materials are assigned to the costume. <br/>
 **Primary Actor**: Designer, Student organizer<br/>
@@ -62,7 +62,7 @@ Use Case: 8 View Progress
 **Level**: Sub function <br/>
 **Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer.<br/>
 
-Use Case: 9 Fill Measurement form
+<a id="FillMeasurementForm"></a>Use Case: 9 Fill Measurement form
 -------------------------------------------------------------------------------
 **Title(Goal)**: The performer is responsible to fill the personal information form <br/>
 **Primary Actor**: Performer<br/>
@@ -70,7 +70,7 @@ Use Case: 9 Fill Measurement form
 **Level**: Sub function <br/>
 **Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume. <br/>
 
-Use Case: 10 Sign out
+<a id="SignOut"></a>Use Case: 10 Sign out
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer, organizers can sign out once the task is done <br/>
 **Primary Actor**: Designer, Organizer<br/>
@@ -78,7 +78,7 @@ Use Case: 10 Sign out
 **Level**: Sub function <br/>
 **Story**: The designer and organizers can sign out once the tasks are completed.<br/>
 
-Use Case: 11 Create event
+<a id="CreateEvent"></a>Use Case: 11 Create event
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer can create an event <br/>
 **Primary Actor**: Designer <br/>
@@ -86,7 +86,7 @@ Use Case: 11 Create event
 **Level**: Primary task <br/>
 **Story**: The designer creates an event by giving the information about the event, number of actors and date of the event.<br/>
 
-Use Case: 12 Create a Designer Pull List
+<a id="DesignerPullList"></a>Use Case: 12 Create a Designer Pull List
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer can create a designer pull list that have the information about the actor and the role.<br/>
 **Primary Actor**: Designer <br/>
@@ -94,7 +94,7 @@ Use Case: 12 Create a Designer Pull List
 **Level**: Primary task <br/>
 **Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role. The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list.<br/>
 
-Use Case: 13 Check-off items in Shop Pull List
+<a id="ShopPullList"></a>Use Case: 13 Check-off items in Shop Pull List
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers can shop the materials based on the designer pull list created by the designer.<br/>
 **Primary Actor**: Student Organizer <br/>
@@ -102,7 +102,7 @@ Use Case: 13 Check-off items in Shop Pull List
 **Level**: Primary task <br/>
 **Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not. <br/>
 
-Use Case: 14 Add a photograph of the performer
+<a id="UploadPhoto"></a>Use Case: 14 Add a photograph of the performer
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers and designer can take photograph of the performer to embed it along with measurements.<br/>
 **Primary Actor**: Developer, Student Organizer <br/>
@@ -131,7 +131,6 @@ Use Case: 14 Add a photograph of the performer
 * Add photograph of the performer 
 * Sign out 
 
-[linknkkk](#extension)
 
 Rough sketch of use case diagram on paper 
 ![img_20180619_145231206](https://user-images.githubusercontent.com/31740161/41620932-d0839d6c-73d0-11e8-965e-7d6cb6aafc5d.jpg)
