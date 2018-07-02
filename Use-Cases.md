@@ -98,6 +98,9 @@ Use Case: 2 Access to organizers
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
 **Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role. The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list.<br/>
+**Usecase Diagram:**<br>
+![designer pull list](https://user-images.githubusercontent.com/31740161/42186189-400a8dea-7e11-11e8-83db-a0cf68d1ddef.png)
+
 
 <a id="ShopPullList"></a>Use Case: 13 Check-off items in Shop Pull List
 -------------------------------------------------------------------------------
