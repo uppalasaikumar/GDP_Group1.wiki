@@ -1,6 +1,6 @@
 ### Iteration 1
 
-1.  We need to store the Sign-Up information which includes.
+1.  We need to store the Sign-Up information of the student organizers which includes.
     * User Name
     * Password which is encrypted
     * Acess code 
@@ -30,14 +30,20 @@
 
 4. There should be a table that contains the information about the performer which includes his/her general measurements.
   
-    * cheast
+    * Chest
     * Waist
     * Sleeve 
     * Hip
     * InSeam
     * OutSeam
     * Shoe Size
-    * Head
+    * Head 
+    * Neck
+    * Full girth
+    * Full hip
+    * Half girth
+    * Armscye
+
 
 5.  There should be a table that contains the list of information for Pull List and Shop Pull List.
      
@@ -49,10 +55,6 @@
     * Size
     * Notes
     * Flag Box : This is True/False based upon the input from the organizers(Shop Pull list)
-
-6. There should be a table that contains all the information regarding the measurements. This information is entered by the designer.
-
-    * Complete Body measurements 
 
 ## Summary of Data we store:
 
