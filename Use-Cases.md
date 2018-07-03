@@ -76,6 +76,8 @@ Use Case: 2 Access to organizers
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
 **Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume. <br/>
+**Usecase diagram:**<br>
+![performer - page 1](https://user-images.githubusercontent.com/31740161/42193057-1de90388-7e32-11e8-8762-8824a5481fcc.png)
 
 <a id="SignOut"></a>Use Case: 10 Sign out
 -------------------------------------------------------------------------------
