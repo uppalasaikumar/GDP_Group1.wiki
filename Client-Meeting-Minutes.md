@@ -18,7 +18,7 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * The shop members can take a photograph of the actor along with the measurements.<br/>
 
 **Pre-Work for the meeting:**<br/>
-We have formed few questions that are to be discussed with the client. The questions are found here: [https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
+We have formed few questions that are to be discussed with the client. The questions are found here: [Questions for Client Meeting 1](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting1)
  
 **Client Meeting - 2:<br/>**
 **Date:** 06/28/2018<br/>            
@@ -39,3 +39,5 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * The designer wants to add the information about the office by adding the images of her office so that it would be easy for the student organizers to check her office images.
 * While taking the measurements it would be helpful to the designer if the images are included for the body parts measurements.
 * Designer pull list would be done in spreadsheet.<br/>
+**Pre-Work for the meeting:**<br/>
+We have formed few questions that are to be discussed with the client based on the doubts we had during developing the prototypes. The questions are found here: [Questions for Client Meeting 2](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting2)
