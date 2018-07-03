@@ -1,4 +1,4 @@
-**Questions for client meeting - 1 :**<br>
+<a id="clientmeeting1"></a>**Questions for client meeting - 1 :**<br>
 1. If you take the measurements of an individual for the current play do you want to continue the same measurements for the person for the next play? 
 2. How will you take measurements depending on the number of individual outfits for a play or all the measurements from head to toe?
 3. Is there any data to have the immediate check what all costumes including sizes are available in the store?
@@ -8,7 +8,7 @@
 7. Do the customers have the access to the website?
 8. How do you give the credentials for the customers? 
 
-**Questions for client meeting - 2 :**<br>
+<a id="clientmeeting2"></a>**Questions for client meeting - 2 :**<br>
 1. Does the client wants to have Google sheets for mandatory in her website?  
 2. Does the client want the display of the measurements in spreadsheet/table format?  
 3. What is the information like play deadline, number of performers and many other aspects that the play would cover?  
