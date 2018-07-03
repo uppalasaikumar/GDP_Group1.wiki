@@ -6,7 +6,7 @@
 **Level**: Primary task<br/>
 **Story**: The designer sign in using the admin access credentials so that she can view the projects, send the measurement form to the performers.<br/>
 
-Use Case: 2 Access to organizers
+<a id="AccessToOrganizers"></a>Use Case: 2 Access to organizers
 -------------------------------------------------------------------------------
 **Title(Goal)**: Designer can create organizers by giving them the login credentials. <br/>
 **Primary Actor**: Designer<br/>
