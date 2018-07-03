@@ -94,6 +94,8 @@ Use Case: 2 Access to organizers
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
 **Story**: The designer creates an event by giving the information about the event, number of actors and date of the event.<br/>
+**Usecase Diagram: **<br>
+![create event - page 1](https://user-images.githubusercontent.com/31740161/42231952-9f823ace-7eb2-11e8-8baf-2c10a6159224.png)
 
 <a id="DesignerPullList"></a>Use Case: 12 Create a Designer Pull List
 -------------------------------------------------------------------------------
