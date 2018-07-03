@@ -58,6 +58,8 @@ Use Case: 2 Access to organizers
 **Scope**: Stephi's office<br/>
 **Level**: Summary <br/>
 **Story**: The designer designs the costume based the role of the performer in the play. The costume includes the accessories from head to toe.<br/>
+**Usecase Diagram:**<br>
+![design costume - page 1](https://user-images.githubusercontent.com/31740161/42192541-1b5efa8a-7e2f-11e8-8fad-86d0387f49bd.png)
 
 <a id="ViewProgress"></a>Use Case: 8 View Progress
 -------------------------------------------------------------------------------
