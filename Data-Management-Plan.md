@@ -68,7 +68,7 @@ We need to store the information related to designers and organizers along with 
 4. The collecting the information of the performer we will provide the drop-down functionality in the designer pull list page.
 
 ## ER diagram: 
-![er-diagram](https://user-images.githubusercontent.com/31708244/42072155-b78fbac4-7b24-11e8-9c4f-fed5cc688144.jpeg)
+![er-diagram - page 1](https://user-images.githubusercontent.com/31708244/42253032-6996396c-7f05-11e8-93c9-3a31e85c9498.png)
 
 ## Summary of ER Diagram: 
 As a part of the first Iteration, we divide the data into 6 entities. They are DesignerPullList, GeneralMeasurement, MeasurementsDesignerForm, Performer, Project, Event.
