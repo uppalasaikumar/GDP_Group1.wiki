@@ -122,10 +122,18 @@
 <a id="UploadPhoto"></a>Use Case: 14 Add a photograph of the performer
 -------------------------------------------------------------------------------
 **Title(Goal)**: The student organizers and designer can take photograph of the performer to embed it along with measurements.<br/>
-**Primary Actor**: Developer, Student Organizer <br/>
+**Primary Actor**: Designer, Student Organizer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Sub-function <br/>
 **Story**: The designer and the student organizers can embed a picture of the performer so that it would be easy while designing the costume rather than imagining the performers who have same names. <br/>
+
+<a id="Rental Information"></a>Use Case: 14 Add rental information about a costume
+-------------------------------------------------------------------------------
+**Title(Goal)**: The designer gives her costumes to customers on rental basis which can be maintained as informaion<br/>
+**Primary Actor**: Designer<br/>
+**Scope**: Stephi's office <br/>
+**Level**: Sub-function <br/>
+**Story**: The designer can enter the information of the rented costume by noting the date given, date to be returned and the customer details. <br/>
 
 **Actors:**<br/>
 * Designer
