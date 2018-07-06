@@ -127,7 +127,7 @@
 **Level**: Sub-function <br/>
 **Story**: The designer and the student organizers can embed a picture of the performer so that it would be easy while designing the costume rather than imagining the performers who have same names [(FR 12)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr12). <br/>
 
-<a id="Rental Information"></a>Use Case: 14 Add rental information about a costume
+<a id="RentalInformation"></a>Use Case: 15 Add rental information about a costume
 -------------------------------------------------------------------------------
 **Title(Goal)**: The designer gives her costumes to customers on rental basis which can be maintained as informaion<br/>
 **Primary Actor**: Designer<br/>
