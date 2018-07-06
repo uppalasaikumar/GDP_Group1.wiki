@@ -8,7 +8,7 @@
 |<a id="fr4"> </a> FR4                     |    The system SHALL allow the designer to create/read/update/delete the measurements.|  [4](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#TakeMeasurements)  |<br/>
 |<a id="fr5"> </a> FR5           |    The system SHALL allow the student organizers to create/read/update/delete the measurements.| [4](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#TakeMeasurements)  |<br/>
 |<a id="fr6"> </a> FR6                 |    The system SHALL allow the performer to enter their contact information. |<br/>
-|<a id="fr7"> </a> FR7                 |    The system SHALL be responsive to all devices.                           |<br/>
+|<a id="fr7"> </a> FR7                  |    The system SHOULD allow the designer to create an event by giving the event name, date.|<br/>
 |<a id="fr8"> </a> FR8                 |    The system SHALL allow the designer to give access codes to the student organizers.|<br/>             
 |<a id="fr9"> </a> FR9                |    The system SHALL NOT provide login access to the performers.             |<br/>                                       
 |<a id="fr10"> </a> FR10                     |    The system SHALL allow the designer/student organizers to create an event.|    [11](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#CreateEvent)  |<br/>
@@ -28,4 +28,4 @@
 |<a id="fr24"> </a> FR24                  |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
 |<a id="fr25"> </a> FR25                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|   [12](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#DesignerPullList)  |<br/>
 |<a id="fr26"> </a> FR26                  |    The system MAY provide the information about the costume progress to the student organizers and the designer.|<br/>
-|<a id="fr27"> </a> FR27                  |    The system SHOULD allow the designer to create an event by giving the event name, date.|<br/>
+
