@@ -83,6 +83,8 @@ We need to store the information related to designers and organizers along with 
 
 5. To view, the collections use the following command <br/>
     Exmaple command : db.getCollection('EmployeeInfo').find().pretty()
+
+### Link to MongoDB documentation showing CRUD operations: [https://docs.mongodb.com/manual/crud/](https://docs.mongodb.com/manual/crud/)
     
 ## Pic showing the EmployeeInfo collection<br/>
 ![capture](https://user-images.githubusercontent.com/31738776/42363384-164cd496-80bd-11e8-93fd-a12caae8c155.PNG)
