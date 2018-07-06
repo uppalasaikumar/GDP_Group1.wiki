@@ -72,19 +72,19 @@ We need to store the information related to designers and organizers along with 
 
 1. Start the Mongo server and open mongo shell.
 
-2. Create the database
+2. Create the database<br/>
    Example command : use GDP1_testdata
 
-3. Create the collections in the database using the following command.
+3. Create the collections in the database using the following command.<br/>
    Example command : db.createCollection('EmployeeInfo')
 
-4. Insert the JSON data in the new collections by using the following command.
+4. Insert the JSON data in the new collections by using the following command.<br/>
    command:  db.EmployeeInfo.insertMany() #Insert complete data set in the brackets.
 
-5. To view, the collections use the following command 
+5. To view, the collections use the following command <br/>
     Exmaple command : db.getCollection('EmployeeInfo').find().pretty()
     
-## Pic showing the EmployeeInfo collection
+## Pic showing the EmployeeInfo collection<br/>
 ![capture](https://user-images.githubusercontent.com/31738776/42363384-164cd496-80bd-11e8-93fd-a12caae8c155.PNG)
 
 
