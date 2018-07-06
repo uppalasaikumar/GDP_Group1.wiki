@@ -88,7 +88,7 @@ We need to store the information related to designers and organizers along with 
 ![capture](https://user-images.githubusercontent.com/31738776/42363384-164cd496-80bd-11e8-93fd-a12caae8c155.PNG)
 
 
-
+## we are not using relational database. The below is just for reference which is part of our initial plan.
 ## ER diagram: 
 ![er-diagram - page 1](https://user-images.githubusercontent.com/31708244/42253032-6996396c-7f05-11e8-93c9-3a31e85c9498.png)
 
