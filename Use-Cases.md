@@ -4,7 +4,7 @@
 **Primary Actor**: Designer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Primary task<br/>
-**Story**: The designer sign in using the admin access credentials so that she can view the projects, send the measurement form to the performers.<br/>
+**Story**: The designer sign in using the admin access credentials so that she can view the projects, send the measurement form to the performers, give access to the student organizers.<br/>
 
 <a id="AccessToOrganizers"></a>Use Case: 2 Access to organizers
 -------------------------------------------------------------------------------
