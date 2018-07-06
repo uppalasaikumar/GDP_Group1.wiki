@@ -49,7 +49,7 @@
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office<br/>
 **Level**: Primary task <br/>
-**Story**: The designer assigns the material to a role based on the play and the designed costume. The material is assigned to an actors considering the personal information of the actors like allergic to materials, health issues. <br/>
+**Story**: The designer assigns the material to a role by selecting the material from the drop down list based on the play and the designed costume. The material is assigned to an actors considering the personal information of the actors like allergic to materials, health issues [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13). <br/>
 
 <a id="DesignCostume"></a>Use Case: 7 Design costume
 -------------------------------------------------------------------------------
@@ -57,7 +57,7 @@
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office<br/>
 **Level**: Summary <br/>
-**Story**: The designer designs the costume based the role of the performer in the play. The costume includes the accessories from head to toe.<br/>
+**Story**:The costume includes the accessories from head to toe [(FR 21)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr21). The designer designs the costume based the role of the performer in the play [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13). <br/>
 **Usecase Diagram:**<br>
 ![design costume - page 1](https://user-images.githubusercontent.com/31740161/42192541-1b5efa8a-7e2f-11e8-8fad-86d0387f49bd.png)
 
@@ -67,7 +67,7 @@
 **Primary Actor**: Designer, Student organizer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer.<br/>
+**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer [(FR 26)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr26).<br/>
 
 <a id="FillMeasurementForm"></a>Use Case: 9 Fill Measurement form
 -------------------------------------------------------------------------------
@@ -75,7 +75,7 @@
 **Primary Actor**: Performer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume. <br/>
+**Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume [(FR 16)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#16). <br/>
 **Usecase diagram:**<br>
 ![performer - page 1](https://user-images.githubusercontent.com/31740161/42193057-1de90388-7e32-11e8-8762-8824a5481fcc.png)
 
@@ -85,7 +85,7 @@
 **Primary Actor**: Designer, Organizer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The designer and organizers can sign out once the tasks are completed.<br/>
+**Story**: The designer and organizers can sign out once the tasks are completed [(FR 18)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr18).<br/>
 
 <a id="CreateEvent"></a>Use Case: 11 Create event
 -------------------------------------------------------------------------------
@@ -93,8 +93,8 @@
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
-**Story**: The designer creates an event by giving the information about the event, number of actors and date of the event.<br/>
-**Usecase Diagram: **<br>
+**Story**: The designer creates an event by giving the information about the event, number of actors and date of the event [(FR 7)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr7).<br/>
+**Usecase Diagram:**<br>
 ![create event - page 1](https://user-images.githubusercontent.com/31740161/42231952-9f823ace-7eb2-11e8-8baf-2c10a6159224.png)
 
 <a id="DesignerPullList"></a>Use Case: 12 Create a Designer Pull List
@@ -103,7 +103,7 @@
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
-**Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role. The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list.<br/>
+**Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13). The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list [(FR 23)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr23).<br/>
 **Usecase Diagram:**<br>
 ![designer pull list](https://user-images.githubusercontent.com/31740161/42186189-400a8dea-7e11-11e8-83db-a0cf68d1ddef.png)
 
@@ -114,7 +114,7 @@
 **Primary Actor**: Student Organizer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
-**Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not. <br/>
+**Story**: The designers pull list can be accessed by the student organizers. The pull list is given to them with an extra column to check off whether they collected the materials or not [(FR 23)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr23). <br/>
 
 **Usecase diagram:**<br>
 ![shoppull list - page 1](https://user-images.githubusercontent.com/31740161/42186311-ce12ab40-7e11-11e8-9a31-61dbd7b54695.png)
@@ -125,7 +125,7 @@
 **Primary Actor**: Designer, Student Organizer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Sub-function <br/>
-**Story**: The designer and the student organizers can embed a picture of the performer so that it would be easy while designing the costume rather than imagining the performers who have same names. <br/>
+**Story**: The designer and the student organizers can embed a picture of the performer so that it would be easy while designing the costume rather than imagining the performers who have same names [(FR 12)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr12). <br/>
 
 <a id="Rental Information"></a>Use Case: 14 Add rental information about a costume
 -------------------------------------------------------------------------------
@@ -133,7 +133,7 @@
 **Primary Actor**: Designer<br/>
 **Scope**: Stephi's office <br/>
 **Level**: Sub-function <br/>
-**Story**: The designer can enter the information of the rented costume by noting the date given, date to be returned and the customer details. <br/>
+**Story**: The designer can enter the information of the rented costume by noting the date given, date to be returned and the customer details [(FR 15)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr15). <br/>
 
 **Actors:**<br/>
 * Designer
