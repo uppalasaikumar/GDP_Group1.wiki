@@ -24,5 +24,6 @@
 |<a id="fr20"> </a> FR20                   |    The system SHOULD allow the designer/student organizers to search by show/performer/month.|<br/>
 |<a id="fr21"> </a> FR21                   |    The system SHOULD allow the designer/student organizers to take body measurements separately(top & bottom) .|<br/>
 |<a id="fr22"> </a> FR22                   |    The system SHOULD provide a mini clock at the top of the page.|<br/>
-|<a id="fr23"> </a> FR23                  |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
-|<a id="fr24"> </a> FR24                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|   [12](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#DesignerPullList)  |<br/>
+|<a id="fr23"> </a> FR23                   |    The system SHOULD provide a list for the student organizers to check off the items from the designers pull list.  |<br/>
+|<a id="fr24"> </a> FR24                  |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
+|<a id="fr25"> </a> FR25                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|   [12](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#DesignerPullList)  |<br/>
