@@ -75,7 +75,7 @@
 **Primary Actor**: Performer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume [(FR 16)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#16). <br/>
+**Story**: The performer fills the personal information form that includes the columns like size, allergies, specifications in the materials, health problems and any restrictions to the costume [(FR 16, 6)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#16). <br/>
 **Usecase diagram:**<br>
 ![performer - page 1](https://user-images.githubusercontent.com/31740161/42193057-1de90388-7e32-11e8-8762-8824a5481fcc.png)
 
