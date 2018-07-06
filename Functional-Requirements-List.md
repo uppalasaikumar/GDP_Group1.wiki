@@ -27,3 +27,4 @@
 |<a id="fr23"> </a> FR23                   |    The system SHOULD provide a list for the student organizers to check off the items from the designers pull list.  |<br/>
 |<a id="fr24"> </a> FR24                  |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
 |<a id="fr25"> </a> FR25                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|   [12](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#DesignerPullList)  |<br/>
+|<a id="fr26"> </a> FR26                  |    The system MAY provide the information about the costume progress to the student organizers and the designer.|<br/>
