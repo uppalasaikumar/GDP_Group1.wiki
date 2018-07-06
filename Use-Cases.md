@@ -67,7 +67,7 @@
 **Primary Actor**: Designer, Student organizer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub function <br/>
-**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer [(FR 26)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr26).<br/>
+**Story**: The designer and the student organizers can view the progress of the costume like tracking it whether the costume designing has started or the materials are assigned or the the costume is ready to deliver to the performer [(FR 25)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr25).<br/>
 
 <a id="FillMeasurementForm"></a>Use Case: 9 Fill Measurement form
 -------------------------------------------------------------------------------
@@ -103,7 +103,7 @@
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office <br/>
 **Level**: Primary task <br/>
-**Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13). The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list [(FR 23)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr23).<br/>
+**Story**: The designer creates a designer pull list which includes drop downs for selecting the performers name and its role [(FR 13, 11)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13). The material is accordingly selected by the designer and once the list is finalized it is given to the student organizers as a shop pull list [(FR 23)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr23).<br/>
 **Usecase Diagram:**<br>
 ![designer pull list](https://user-images.githubusercontent.com/31740161/42186189-400a8dea-7e11-11e8-83db-a0cf68d1ddef.png)
 
