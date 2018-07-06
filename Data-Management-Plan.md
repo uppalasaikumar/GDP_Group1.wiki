@@ -58,7 +58,8 @@
 
 ## Summary of Data we store:
 
-We need to store the information related to designers and organizers along with the encrypted password and access code for each user. The main part of the project is to store the data related to performers. We store the personal information of the performer along with medication and general measurements and the measurements that were taken by the designer.
+We need to store the information related to designers and organizers along with the encrypted password and access code for each user. The main part of the project is to store the data related to performers. We store the personal information of the performer along with medication and general measurements and the measurements that were taken by the designer.we are using non-relational database(NoSql) with 6 collections that include EmployeeInfo, MeasuremetInfo, EventInfo, LoginInfo, PerformerInfo. These 6 collections provide all functionalities that are required for the project. our project repository consists of Seed data which contains all 6 collections which can be used in implemetation process.
+
 
 ## Mapping of Functional Requirements to data:
 
@@ -66,6 +67,27 @@ We need to store the information related to designers and organizers along with 
 2. By storing the performer information and measurements information, we can filter the same data in different fields that give flexibility to the designers. 
 3.  We store the information related to plays/Events that makes the dashboard showing event information with deadlines.
 4. The collecting the information of the performer we will provide the drop-down functionality in the designer pull list page.
+
+## Steps to load test data in to database:
+
+1. Start the Mongo server and open mongo shell.
+
+2. Create the database
+   Example command : use GDP1_testdata
+
+3. Create the collections in the database using the following command.
+   Example command : db.createCollection('EmployeeInfo')
+
+4. Insert the JSON data in the new collections by using the following command.
+   command:  db.EmployeeInfo.insertMany() #Insert complete data set in the brackets.
+
+5. To view, the collections use the following command 
+    Exmaple command : db.getCollection('EmployeeInfo').find().pretty()
+    
+## Pic showing the EmployeeInfo collection
+![capture](https://user-images.githubusercontent.com/31738776/42363384-164cd496-80bd-11e8-93fd-a12caae8c155.PNG)
+
+
 
 ## ER diagram: 
 ![er-diagram - page 1](https://user-images.githubusercontent.com/31708244/42253032-6996396c-7f05-11e8-93c9-3a31e85c9498.png)
