@@ -28,3 +28,4 @@
 |<a id="fr24"> </a> FR24                  |    The system MAY provide instructions to get into the designers office in contact page of designer.|<br/>
 |<a id="fr25"> </a> FR25                   |    The system MAY provide a checkbox to select the performer measurements in designers pull list.|   [12](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#DesignerPullList)  |<br/>
 |<a id="fr26"> </a> FR26                  |    The system MAY provide the information about the costume progress to the student organizers and the designer.|<br/>
+|<a id="fr27"> </a> FR27                  |    The system SHOULD allow the designer to create an event by giving the event name, date.|<br/>
