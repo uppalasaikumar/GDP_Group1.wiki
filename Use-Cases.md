@@ -4,7 +4,7 @@
 **Primary Actor**: Designer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Primary task<br/>
-**Story**: The designer sign in using the admin access credentials so that she can view the projects, send the measurement form to the performers, give access to the student organizers.<br/>
+**Story**: The designer sign in using the admin access credentials ([FR1,2](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr1)) so that she can view the projects, send the measurement form to the performers, give access to the student organizers and also change the password if she forgets it [(FR 4, 8, 14, 17) ](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr4).<br/>
 
 <a id="AccessToOrganizers"></a>Use Case: 2 Access to organizers
 -------------------------------------------------------------------------------
@@ -12,7 +12,7 @@
 **Primary Actor**: Designer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Primary task<br/>
-**Story**: The designer creates the login credentials for the student organizers who work under her. By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer.<br/>
+**Story**: The designer creates the login credentials for the student organizers who work under her [(FR 8)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr8). By having these credentials the organizers can perform all the CRUD operations on the measurements of the performer [(FR 13, 20, 21, 24, 5 )](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13).<br/>
 
 **Usecase diagram:**<br>
 ![accesstoorganizers - page 1](https://user-images.githubusercontent.com/31740161/42186020-a0a090ba-7e10-11e8-986e-be37ca8dad10.png)
@@ -23,15 +23,15 @@
 **Primary Actor**: Designer, Student organizer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub Function<br/>
-**Story**: The designer and the student organizers can access the information of the performers based on the projects. The measurements of the individual actors would be displayed and only the required measurements can be check-boxed to design a costume for the play.<br/>
+**Story**: The designer and the student organizers can access the information of the performers based on the projects [(FR 19)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr19). The measurements of the individual actors would be displayed and only the required measurements can be selected from the drop down list to design a costume for the play [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13).<br/>
 
 <a id="TakeMeasurements"></a>Use Case: 4 Take Measurements
 -------------------------------------------------------------------------------
-**Title(Goal)**: Designer can view the projects and the actors in the play with their respective measurements. <br/>
+**Title(Goal)**: Designer can take the measurements of the performers once they visit their office.<br/>
 **Primary Actor**: Designer <br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub Function<br/>
-**Story**: The designer takes the measurements of a performer when he visits the office. The performer's costume is designed by the designer based on the role in the play and the measurements.<br/>
+**Story**: The designer takes the measurements of a performer when he visits the office [(FR 21)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr21). The performer's costume is designed by the designer based on the role in the play and the measurements by selecting the names from the drop down list so that a designer pull list can be created [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13).<br/>
 **Usecase diagram:**<br>
 ![takemeaurements - page 1](https://user-images.githubusercontent.com/31740161/42186125-00b73116-7e11-11e8-8b8a-3b482446c44e.png)
 
@@ -41,7 +41,7 @@
 **Primary Actor**: Student Organiser <br/>
 **Scope**: Stephi's office<br/>
 **Level**: Primary task <br/>
-**Story**: The student organizers would have a list for the actors and the materials used for the play along with the respective measurements. They search for the materials based on the sizes assigned. <br/>
+**Story**: The student organizers would have a list for the actors and the materials used for the play along with the respective measurements. They search for the materials based on the sizes assigned [(FR 23) ](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr23). <br/>
 
 <a id="AssignMaterials"></a>Use Case: 6 Assign Materials
 -------------------------------------------------------------------------------
