@@ -2,9 +2,9 @@
 
 | **Section/ Requirement ID**   |    **Requirement Definition**  | **Use Case Mapping**|
 | ----------------------------- |-------------------------------| ---------------------| 
-|<a id="fr1"> </a>FR1                     |    The system SHALL allow only the designer to sign in.                        | [1](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#SignIn)|<br/>
+|<a id="fr1"> </a>FR1                     |    The system SHALL allow only the designer to sign up.                        | [1](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#SignIn)|<br/>
 |<a id="fr2"> </a> FR2                     |    The system SHALL accept designer login credentials.                         | [1](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#SignIn)|<br/>
-|<a id="fr3"> </a> FR3                     |    The system SHALL NOT store passwords in plain text.                      ||<br/>
+|<a id="fr3"> </a> FR3                     |    The system SHALL allow the student organizers to sign in.                      |[3](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#ViewProjects)|<br/>
 |<a id="fr4"> </a> FR4                     |    The system SHALL allow the designer to create/read/update/delete the measurements.|  [4](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#TakeMeasurements)  |<br/>
 |<a id="fr5"> </a> FR5           |    The system SHALL allow the student organizers to create/read/update/delete the measurements.| [2](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#AccessToOrganizers)  |<br/>
 |<a id="fr6"> </a> FR6                 |    The system SHALL allow the performer to enter their contact information. | [9](https://github.com/S530489/GDP_Group1/wiki/Use-Cases/#FillMeasurementForm)|<br/>
