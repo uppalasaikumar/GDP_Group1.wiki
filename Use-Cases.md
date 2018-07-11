@@ -23,7 +23,7 @@
 **Primary Actor**: Designer, Student organizer<br/>
 **Scope**: Stephi's office<br/>
 **Level**: Sub Function<br/>
-**Story**: The designer and the student organizers can access the information of the performers based on the projects [(FR 19)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr19). The measurements of the individual actors would be displayed and only the required measurements can be selected from the drop down list to design a costume for the play [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13).<br/>
+**Story**: The designer and the student organizers can access the information of the performers based on the projects once they sign in [(FR 3,19)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr3). The measurements of the individual actors would be displayed and only the required measurements can be selected from the drop down list to design a costume for the play [(FR 13)](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List/#fr13).<br/>
 
 <a id="TakeMeasurements"></a>Use Case: 4 Take Measurements
 -------------------------------------------------------------------------------
