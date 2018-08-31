@@ -4,3 +4,7 @@
 
 | **Student**   |    **Task**  | **Verification**|
 | ----------------------------- |-------------------------------| ---------------------|
+| **Sai Kumar Uppala**             | **1.** Add the print function to different pages that has forms so that they can be downloaded as PDF|**1.** Can be verified by clicking on the print button and the form would be saved in PDF format. |<br/>
+| **Shirisha Reddy Rapole**             | **1.** To get the performers details by using the seed data|**1.** Can be verified by clicking on the performer button and getting the details about the sizes and personal information. |<br/>
+| **Hema Chaudary Paladugu**             | **1.** Customize and add styling for all the pages.|**1.** Demonstration of styling in all the pages. |<br/>
+| **Rohith Kumar Agiru**             |**1.** Create a view for the designer's contact page that has the information about Stephie. <br/> **2.** Create a login page that works only for given mail id and password|**1.** Demonstration of the view for the contact page.<br/><br/> **2.** Can verify by giving the credentials to login to the website. |<br/>
