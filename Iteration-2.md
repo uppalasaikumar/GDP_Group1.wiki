@@ -1,4 +1,4 @@
-* **Tasks from the previous iteration plan that did not get completed**: We have modified the iteration plan 1 so the tasks are completed by all the individuals based on the plan.
+* **Tasks from the previous iteration plan that did not get completed**: We have modified the iteration plan 1 so there re a couple of tasks that are incomplete. We need to embed the performer information form in the mail and also the login page is not done. 
 * **Tasks from the previous iteration plan to this current plan**: As of now we are not planning to get any of the tasks from plan 1 since they need a database connection.
 * **Assignment of tasks to group members**:
 
@@ -8,3 +8,6 @@
 | **Shirisha Reddy Rapole**             | **1.** To get the performers details by using the seed data|**1.** Can be verified by clicking on the performer button and getting the details about the sizes and personal information. |<br/>
 | **Hema Chaudary Paladugu**             | **1.** Customize and add styling for all the pages.|**1.** Demonstration of styling in all the pages. |<br/>
 | **Rohith Kumar Agiru**             |**1.** Create a view for the designer's contact page that has the information about Stephie. <br/> **2.** Create a login page that works only for given mail id and password|**1.** Demonstration of the view for the contact page.<br/><br/> **2.** Can verify by giving the credentials to login to the website. |<br/>
+
+* **Concrete plan for demonstrating completion of every task**: The integration of all the verification steps would make a plan for demonstrating the completion of every task. 
+ 
