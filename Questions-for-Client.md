@@ -14,4 +14,8 @@
 3. What is the information like play deadline, number of performers and many other aspects that the play would cover?  
 4. Would the client prefer drop down menu or check box for the designer's pull list?  
 5. Does the client have any other particular requirements other than these?
+
+<a id="clientmeeting3"></a>**Questions for client meeting - 3 :**<br>
+1. Are the play names fixed or there are new plays everytime?
+2. In the designer's pull list do the materials for the roles are constant?
    
