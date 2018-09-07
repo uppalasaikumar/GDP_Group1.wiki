@@ -18,4 +18,8 @@
 <a id="clientmeeting3"></a>**Questions for client meeting - 3 :**<br>
 1. Are the play names fixed or there are new plays everytime?
 2. In the designer's pull list do the materials for the roles are constant?
+3. Are the colors and the clothing items are fixed or variables?
+4. Do you want any delete options to remove the performer from the play?
+5. Do you want a button in projects page to add a project? If so what are the attributes required to add a new project?
+6. Do you want to suggest any website to have the background pictures? 
    
