@@ -59,14 +59,51 @@ To give a brief demo on the project done and ask for any suggestions so as to re
 **Attendees:**<br/>
 Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Agiru <br/>
 **Meeting Notes/Discussion:**<br/>
-* Measurements must be taken in inches only.
-* The client suggested a site for using the background images. [Click here](https://www.fabric.com/)
-* The clothing items and the colors in the designer pull list must be drop down and are fixed.
-* The client likes to have the images of routes to her office in the contact page.
-* In the performer information form it is not required to display the details regarding the physical address of the performer.
-* The client likes to have a display for showing the time in each of the pages.
-* The projects keep changing so a button for adding new project is required.
-* The details that are required to add a new project are image for the project, title, deadline and some notes regarding the project.
+**Specific questions and answers in the meeting:**
+
+Shirisha: Are the play names fixed or there are new plays everytime?
+
+Client: The projects keep changing so a button for adding new project is required.
+
+Hema: What are the attributes required to add a new project?
+
+Client: The details that are required to add a new project are image for the project, title, deadline and some notes regarding the project.
+
+Shirisha: Are the colors and the clothing items are fixed or variables?
+
+Client: The clothing items and the colors in the designer pull list must be drop down and are fixed.
+
+Sai Kumar: Are the measurements taken in different types?
+
+Client: Measurements must be taken in inches only.
+
+Sai kumar: By showing the demo of the performer page and asked for suggestions?
+
+Client: In the performer information form it is not required to display the details regarding the physical address of the performer.
+
+Rohith: Do you want anything more in the contact page?
+
+Client: The client likes to have the images of routes to her office in the contact page.
+
+Rohith: Do you want to suggest any website to have the background pictures?
+
+Client: The client suggested a site for using the background images. [Click here](https://www.fabric.com/)
+
+Hema: Do you want a delete option to remove the performer from the play?
+
+Client: Yes, it would be great to have a delete option as in some cases some performer would drop from the play.
+
+Shirisha: As of now do you want to give any extra suggestions by seeing the demo of the project?
+
+Client: It meets the suggestions that I gave. It would be good to have a display for showing the time at the end of every page. 
+
+**Action items:**
+
+1. Sending the mail to the performer.
+
+2. Storing the measurements of the performer and display them as per client requirements.
+
+**Next meeting:** Probably on 14th Sept 2018.
 
 **Pre-Work for the meeting:**<br/>
 We have formed few questions that are to be discussed with the client based on the doubts we have until now. Whether we were following the client's requirements or not. The questions are found here: [Questions for Client Meeting 3](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting3)  
