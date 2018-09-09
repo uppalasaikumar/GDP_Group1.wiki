@@ -1,7 +1,7 @@
 **Step 1:** Go to the firebase website: [https://firebase.google.com/](https://firebase.google.com/) <br/>  
 **Step 2:** Sign in with the google account with the given credentials <br/>  
 * username: gdpprojectgroup1@gmail.com
-* password: 
+* password: Project@123
 
 **Step 3:** Click on "Get Started". <br/>  
 **Step 4:** Select the "Costume Designing System". <br/>  
