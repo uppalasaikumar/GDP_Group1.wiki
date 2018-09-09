@@ -18,9 +18,9 @@
 ## **Meeting Minutes**
 
 * [Meeting Minutes](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** [Client Meeting - 1 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/meeting1)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** [Client Meeting - 2 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/meeting2)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** [Client Meeting - 3 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/meeting3)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** [Client Meeting - 1 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/#meeting1)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** [Client Meeting - 2 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/#meeting2)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** [Client Meeting - 3 ](https://github.com/S530489/GDP_Group1/wiki/Client-Meeting-Minutes/#meeting3)   
 * [Questions for Client](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client)
 
 ## **Development**
