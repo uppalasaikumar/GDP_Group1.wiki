@@ -18,7 +18,9 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * The shop members can take a photograph of the actor along with the measurements.<br/>
 
 **Pre-Work for the meeting:**<br/>
-We have formed few questions that are to be discussed with the client. The questions are found here: [Questions for Client Meeting 1](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting1)
+We have formed few questions that are to be discussed with the client. The questions are found here: [Questions for Client Meeting 1](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting1)  
+  
+******
  
 <a id="clientmeeting2"></a>**Client Meeting - 2:<br/>**
 **Date:** 06/28/2018<br/>            
@@ -41,6 +43,9 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * Designer pull list would be done in spreadsheet.<br/>
 **Pre-Work for the meeting:**<br/>
 We have formed few questions that are to be discussed with the client based on the doubts we had during developing the prototypes. The questions are found here: [Questions for Client Meeting 2](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting2)  
+  
+******
+   
 
 
 <a id="meeting3"></a>**Client Meeting - 3:<br/>**
