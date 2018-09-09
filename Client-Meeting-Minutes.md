@@ -1,4 +1,4 @@
-**Client Meeting - 1:<br/>**
+<a id="meeting1"></a>**Client Meeting - 1:<br/>**
 **Date:** 06/20/2018<br/>            
 **Meeting minutes:** 45 minutes<br/>
 **Start time:** 10:15 AM<br/>
@@ -20,7 +20,7 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 **Pre-Work for the meeting:**<br/>
 We have formed few questions that are to be discussed with the client. The questions are found here: [Questions for Client Meeting 1](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting1)
  
-**Client Meeting - 2:<br/>**
+<a id="clientmeeting2"></a>**Client Meeting - 2:<br/>**
 **Date:** 06/28/2018<br/>            
 **Meeting minutes:** 30 minutes <br/>
 **Start time:** 10:30 AM<br/>
@@ -40,4 +40,29 @@ Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Ag
 * While taking the measurements it would be helpful to the designer if the images are included for the body parts measurements.
 * Designer pull list would be done in spreadsheet.<br/>
 **Pre-Work for the meeting:**<br/>
-We have formed few questions that are to be discussed with the client based on the doubts we had during developing the prototypes. The questions are found here: [Questions for Client Meeting 2](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting2)
+We have formed few questions that are to be discussed with the client based on the doubts we had during developing the prototypes. The questions are found here: [Questions for Client Meeting 2](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting2)  
+
+
+<a id="meeting3"></a>**Client Meeting - 3:<br/>**
+**Date:** 09/07/2018<br/>            
+**Meeting minutes:** 35 minutes <br/>
+**Start time:** 09:00 AM<br/>
+**End time:** 09:35 AM<br/>
+**Location:** Mary Linn Auditorium/Studio Theatre<br/>
+**Meeting Objective:**<br/>
+To give a brief demo on the project done and ask for any suggestions so as to reflect the suggestions in the project.<br/>
+**Attendees:**<br/>
+Shirisha Reddy Rapole, Hema Chaudary Paladugu, Sai Kumar Uppala, Rohith Kumar Agiru <br/>
+**Meeting Notes/Discussion:**<br/>
+* Measurements must be taken in inches only.
+* The client suggested a site for using the background images. [Click here](https://www.fabric.com/)
+* The clothing items and the colors in the designer pull list must be drop down and are fixed.
+* The client likes to have the images of routes to her office in the contact page.
+* In the performer information form it is not required to display the details regarding the physical address of the performer.
+* The client likes to have a display for showing the time in each of the pages.
+* The projects keep changing so a button for adding new project is required.
+* The details that are required to add a new project are image for the project, title, deadline and some notes regarding the project.
+
+**Pre-Work for the meeting:**<br/>
+We have formed few questions that are to be discussed with the client based on the doubts we have until now. Whether we were following the client's requirements or not. The questions are found here: [Questions for Client Meeting 3](https://github.com/S530489/GDP_Group1/wiki/Questions-for-Client/#clientmeeting3)  
+  
