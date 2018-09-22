@@ -1,1 +1,16 @@
-iteration plan 5
+* **Tasks from the previous iteration plan that did not get completed**: We started the testing by creating the debug log and started testing with mocha. The login functionality is not done completely. The project details are not stored in the database.  
+* **Tasks from the previous iteration plan to this current plan**: This time we are planning to take three tasks from the previous iteration.  
+* As the login functionality is not completed we are taking this task from previous iteration plan.
+* The projects created must be stored in the database. 
+* The testing for the website whether the clicked items lead to intended actions or not.
+
+* **Assignment of tasks to group members**:  <br/>
+
+| **Student**   |    **Task**  | **Verification**|
+| ----------------------------- |-------------------------------| ---------------------|
+| **Sai Kumar Uppala**             | **1.** The search functionality for the projects page <br/>**2.** Add remove button to the shop pull list. <br/>**3.** Complete the login functionality and validate the credentials.<br/>**4.** Getting the body measurements based on the selected clothing item in the designer's pull list.|**1.** Can be verified by retrieving the projects. <br/>**2.** Can be verified by selecting the button beside the row to delete it.<br/>**3.** Can be verified by entering the login details to get access of the web page.<br/>**4.** Verified by selecting the tunic and getting the upper body measurements. |<br/>
+| **Shirisha Reddy Rapole**             | **1.** Give the editing options for the measurements based on the access code entered by the client. <br/> **2.** Store the details of the measurements entered by the client for upper body and lower body.<br/> **3.** Continue testing the website using the mocha-chai. |**1.** Can be verified by giving the access code and checking whether the measurements are editable or not. <br/>**2.** Can be verified by checking the performer information page. <br/> **3.** Can be verified by checking the test files. |<br/>
+| **Hema Chaudary Paladugu**             | **1.** Add the project details given by the client in the recent client meeting. <br/>**2.** The new project created must be stored in the database. <br/>**3.** Give the sort by functionality for the projects. <br/>|**1.** Can be verified by opening a project in projects page. <br/>**2.** Can be verified by checking the database.<br/>**3.** Can be verified by selecting the sort option by date or by alphabetical order. <br/>
+| **Rohith Kumar Agiru**             | **1.** Add the images for route to the office given by the client. <br/>**2.** Remove the email id from the contact page and send the mail to client by default for any queries. <br/>**3.** Fix the issues with the routing while creating the new user. <br/>|**1.** Can be verified by viewing the contact page. <br/>**2.** Can be verified by sending the query in the contact page.<br/>**3.** Can be verified by checking the routing for the create new user page.<br/>
+
+* **Concrete plan for demonstrating completion of every task**: Found the feedback from the client and added the iteration tasks based on it. The integration of all the verification steps would make a plan for demonstrating the completion of every task. If any issues found in the middle of execution care would be taken to get to know the issues and solve the issue.
