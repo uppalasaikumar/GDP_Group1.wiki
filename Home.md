@@ -29,3 +29,4 @@
 * [Iteration 3](https://github.com/S530489/GDP_Group1/wiki/Iteration-3)
 * [Iteration 4](https://github.com/S530489/GDP_Group1/wiki/Iteration-4)
 * [Iteration 5](https://github.com/S530489/GDP_Group1/wiki/Iteration-5)
+* [Iteration 6](https://github.com/S530489/GDP_Group1/wiki/Iteration-6)
