@@ -1,7 +1,7 @@
 * **Tasks from the previous iteration plan that did not get completed**: Started testing by using mocha. Tested the server and added the default responses. The logout functionality is done but is not applied for the button that is in the navbar. 
-<br/> 
+
 * **Tasks from the previous iteration plan to this current plan**: This time we are planning to take three tasks from the previous iteration.  
-* As the logout functionality is to be completed in the navbar .
+* As the logout functionality is to be completed in the navbar.
 * The project details must be stored in the database. 
 * The testing for the website whether the clicked items lead to intended actions or not.
 
