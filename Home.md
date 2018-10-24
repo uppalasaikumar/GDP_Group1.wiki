@@ -34,3 +34,7 @@
 
 ## **Burndown chart checklist**
 * https://trello.com/b/WWsGLibU/group01costumedesigning
+
+## **Documentations**
+* [Developer Document](https://github.com/S530489/GDP_Group1/wiki/Developer-Documentation)
+* [Test Plan](https://github.com/S530489/GDP_Group1/wiki/Test-Plan)
