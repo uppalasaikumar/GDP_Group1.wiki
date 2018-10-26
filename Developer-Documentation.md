@@ -1,7 +1,14 @@
 ## **Contents**:  
 1. Tools/services used  
 2. Directions to set up a development environment  
-3. Directions to run the code for testing  
+3. Directions to run the code for testing
+
+## **Prerequisites**
+Following must be downloaded, installed, and configured according to the product directions: 
+
+1. Node.js and npm 
+2. Git version control system
+3. A firebase account  
   
 ## **Tools/services used**
 It is a costume designing app that uses the following:
@@ -9,8 +16,38 @@ It is a costume designing app that uses the following:
 - **Express web framework**: It is a fast, unopinionated, minimalist web framework that is used to create web applications on Node.js platform.
 - **EJS templating engine**: It is used to combine data and a template to produce HTML.
 - **MVC design pattern**: It specifies that an application consist of a data model, presentation information, control information and each of these are separated into different objects.
-- **Lodash for JavaScript object iteration and manipulation**
-- **jQuery library for DOM manipulation**
-- **BootStrap framework for responsive design**
-- **Winston logger**
-- **Firebase**
+- **Lodash for JavaScript object iteration and manipulation**: A modern JavaScript utility library delivering modularity, performance.
+- **jQuery library**: It takes a lot of common tasks that require many lines of JavaScript code to accomplish, and wraps them into methods that you can call with a single line of code. It also does DOM manipulation.
+- **BootStrap framework**: It is the most popular HTML, CSS, and JavaScript framework for developing responsive websites.
+- **Winston logger**:  It is a universal logging library with support for multiple transports that stores your logs.
+- **Firebase**: It is a Backend-as-a-Service(BaaS) which is a real-time database which provides a flexible, expression-based rules and uses a web socket to connect to an app.  
+
+## **Directions to setup environment**
+Follow the below steps to run the costume designing web application:
+
+1. Clone this repository to your local machine or just download the zip folder. If Windows, 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Right-click on parent folder and select:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - git clone https://github.com/S530489/GDP_Group1.git  
+
+2. Install dependencies as needed before running the app  
+Run npm install to install all the dependencies in the package.json file once before you begin and as new dependencies are added.
+
+```
+> npm install
+```  
+3. Live updates  
+Open a command window in your new project folder. Install nodemon globally to enable live updates.
+
+```
+> npm install -g nodemon
+```  
+4. Run the app  
+In Windows, right-click on the project folder and "Open Command Window Here as Administrator". At the prompt, type nodemon app to start the server.  (CTRL-C to stop.)
+
+```
+> nodemon app.js
+```
+Open your browser to the location displayed, e.g. http://localhost:8081/
+ 
+ 
