@@ -1,16 +1,16 @@
 ## **Contents**:  
-1. Tools/services used  
-2. Directions to set up a development environment  
-3. Directions to run the code for testing
+1. [Tools/services used](https://github.com/S530489/GDP_Group1/wiki/Developer-Documentation/#tools)  
+2. [Directions to set up a development environment](https://github.com/S530489/GDP_Group1/wiki/Developer-Documentation/#setupenvi)  
+3. [Directions to run the code for testing](https://github.com/S530489/GDP_Group1/wiki/Developer-Documentation/#runcode)
 
 ## **Prerequisites**
 Following must be downloaded, installed, and configured according to the product directions: 
 
 1. Node.js and npm 
 2. Git version control system
-3. A firebase account  
+3. [A firebase account](https://github.com/S530489/GDP_Group1/wiki/Connection-to-Firebase) 
   
-## **Tools/services used**
+<a id="tools"></a>## **Tools/services used**
 It is a costume designing app that uses the following:
 - **Node.js platform**: It is an open source, cross-platform that provides a run-time environment for developing server-side and networking applications. These applications are written in JavaScript.
 - **Express web framework**: It is a fast, unopinionated, minimalist web framework that is used to create web applications on Node.js platform.
@@ -22,7 +22,7 @@ It is a costume designing app that uses the following:
 - **Winston logger**:  It is a universal logging library with support for multiple transports that stores your logs.
 - **Firebase**: It is a Backend-as-a-Service(BaaS) which is a real-time database which provides a flexible, expression-based rules and uses a web socket to connect to an app.  
 
-## **Directions to setup environment**
+<a id="setupenvi"></a>## **Directions to setup environment**
 Follow the below steps to run the costume designing web application:
 
 1. Clone this repository to your local machine or just download the zip folder. If Windows, 
@@ -41,13 +41,25 @@ Open a command window in your new project folder. Install nodemon globally to en
 
 ```
 > npm install -g nodemon
-```  
-4. Run the app  
+```
+
+<a id="runcode"></a>## **Directions to run the code for testing**  
+1. Run the app  
 In Windows, right-click on the project folder and "Open Command Window Here as Administrator". At the prompt, type nodemon app to start the server.  (CTRL-C to stop.)
 
 ```
 > nodemon app.js
 ```
-Open your browser to the location displayed, e.g. http://localhost:8081/
+Open your browser to the location displayed, e.g. http://localhost:8081/  
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - app.js - Starting point for the application. Defines the express server, requires routes and models. Loads everything and begins listening for events.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - config/ - configuration information configuration/environment variables  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - data/ - seed data loaded each time the application starts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - models/ - schema descriptions for custom data types  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - routes/ - route definitions for the API  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - views/ - EJS - embedded JavaScript and HTML used to create dynamic pages  
+
+
  
  
