@@ -21,5 +21,13 @@
 3. Are the colors and the clothing items are fixed or variables?
 4. Do you want any delete options to remove the performer from the play?
 5. Do you want a button in projects page to add a project? If so what are the attributes required to add a new project?
-6. Do you want to suggest any website to have the background pictures? 
+6. Do you want to suggest any website to have the background pictures?  
+
+<a id="clientmeeting4"></a>**Questions for client meeting - 4 :**<br> 
+1. Do you want to delete individual project also?
+2. Are the access code for editing the measurements to be changed?
+3. Do you want image for performer to be displayed in the performers?
+4. Do you want anything else to add in the projects page?
+5. Can we get the various clothing items to be included in the drop-down and the associated sizes with it?
+6. We are planning to add images to the project when it is created?
    
