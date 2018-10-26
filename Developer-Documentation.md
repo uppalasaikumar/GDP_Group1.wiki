@@ -10,7 +10,8 @@ Following must be downloaded, installed, and configured according to the product
 2. Git version control system
 3. [A firebase account](https://github.com/S530489/GDP_Group1/wiki/Connection-to-Firebase) 
   
-<a id="tools"></a>## **Tools/services used**
+<a id="tools"></a>
+## **Tools/services used**
 It is a costume designing app that uses the following:
 - **Node.js platform**: It is an open source, cross-platform that provides a run-time environment for developing server-side and networking applications. These applications are written in JavaScript.
 - **Express web framework**: It is a fast, unopinionated, minimalist web framework that is used to create web applications on Node.js platform.
@@ -22,7 +23,8 @@ It is a costume designing app that uses the following:
 - **Winston logger**:  It is a universal logging library with support for multiple transports that stores your logs.
 - **Firebase**: It is a Backend-as-a-Service(BaaS) which is a real-time database which provides a flexible, expression-based rules and uses a web socket to connect to an app.  
 
-<a id="setupenvi"></a>## **Directions to setup environment**
+<a id="setupenvi"></a>
+## **Directions to setup environment**
 Follow the below steps to run the costume designing web application:
 
 1. Clone this repository to your local machine or just download the zip folder. If Windows, 
@@ -43,7 +45,8 @@ Open a command window in your new project folder. Install nodemon globally to en
 > npm install -g nodemon
 ```
 
-<a id="runcode"></a>## **Directions to run the code for testing**  
+<a id="runcode"></a>
+## **Directions to run the code for testing**  
 1. Run the app  
 In Windows, right-click on the project folder and "Open Command Window Here as Administrator". At the prompt, type nodemon app to start the server.  (CTRL-C to stop.)
 
