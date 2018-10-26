@@ -30,7 +30,8 @@
 * [Iteration 4](https://github.com/S530489/GDP_Group1/wiki/Iteration-4)
 * [Iteration 5](https://github.com/S530489/GDP_Group1/wiki/Iteration-5)
 * [Iteration 6](https://github.com/S530489/GDP_Group1/wiki/Iteration-6)
-* [Iteration 7](https://github.com/S530489/GDP_Group1/wiki/Iteration-7)
+* [Iteration 7](https://github.com/S530489/GDP_Group1/wiki/Iteration-7)  
+*[Iteration 10](https://github.com/S530489/GDP_Group1/wiki/Iteration-Plan-10)
 
 ## **Burndown chart checklist**
 * https://trello.com/b/WWsGLibU/group01costumedesigning
