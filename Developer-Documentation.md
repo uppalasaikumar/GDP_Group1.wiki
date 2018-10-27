@@ -17,7 +17,8 @@ It is a costume designing app that uses the following:
 - **Express web framework**: It is a fast, unopinionated, minimalist web framework that is used to create web applications on Node.js platform.
 - **EJS templating engine**: It is used to combine data and a template to produce HTML.
 - **MVC design pattern**: It specifies that an application consist of a data model, presentation information, control information and each of these are separated into different objects.
-- **Lodash for JavaScript object iteration and manipulation**: A modern JavaScript utility library delivering modularity, performance.
+- **Lodash for JavaScript object iteration and manipulation**: A modern JavaScript utility library delivering modularity, performance.  
+- **Nodemailer**: It is a module for node.js to send the mails.
 - **jQuery library**: It takes a lot of common tasks that require many lines of JavaScript code to accomplish, and wraps them into methods that you can call with a single line of code. It also does DOM manipulation.
 - **BootStrap framework**: It is the most popular HTML, CSS, and JavaScript framework for developing responsive websites.
 - **Winston logger**:  It is a universal logging library with support for multiple transports that stores your logs.
@@ -42,6 +43,12 @@ Run npm install to install all the dependencies in the package.json file once be
 
 ```
 > npm install -g nodemon
+```
+
+4. Open a command window and type the following command to install nodemailer so that send emails from your computer.  
+
+```
+> npm install nodemailer
 ```
 
 <a id="runcode"></a>
