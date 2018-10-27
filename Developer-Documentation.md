@@ -54,13 +54,13 @@ In Windows, right-click on the project folder and "Open Command Window Here as A
 ```
 Open your browser to the location displayed, e.g. http://localhost:8081/  
 
-**The structure of application**
+**The structure of application**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - app.js - starting point for the application that loads everything and begins listening for events.   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Seed data/ - seed data loaded each time the application starts  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - models/ - schema descriptions for custom data types  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - routes/ - route definitions for the API  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - views/ - EJS - embedded JavaScript and HTML used to create dynamic pages  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - test/ - test filer for testing the UI and unit test
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - test/ - test filer for testing the UI and unit test  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - public/ - has the components that can be used in the whole application like images
 
 
