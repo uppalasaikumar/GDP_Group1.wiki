@@ -24,6 +24,10 @@ It is a costume designing app that uses the following:
 - **Winston logger**:  It is a universal logging library with support for multiple transports that stores your logs.
 - **Firebase**: It is a Backend-as-a-Service(BaaS) which is a real-time database which provides a flexible, expression-based rules and uses a web socket to connect to an app.  
 
+**Tools used for editing and building the code**:  
+- **MS Visual Code**: It includes support for debugging, embedded Git control, syntax highlighting, intelligent code completion. 
+- **MS Command Panel/ GitBash terminal**: Used for running the commands that makes the application run. It supports the Linux commands.
+
 <a id="setupenvi"></a>
 ## **Directions to setup environment**
 Follow the below steps to run the costume designing web application:
