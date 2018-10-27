@@ -38,8 +38,7 @@ Run npm install to install all the dependencies in the package.json file once be
 ```
 > npm install
 ```  
-3. Live updates  
-Open a command window in your new project folder. Install nodemon globally to enable live updates.
+3. Open a command window in your new project folder. Install nodemon globally to enable live updates.
 
 ```
 > npm install -g nodemon
@@ -55,13 +54,14 @@ In Windows, right-click on the project folder and "Open Command Window Here as A
 ```
 Open your browser to the location displayed, e.g. http://localhost:8081/  
 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - app.js - Starting point for the application. Defines the express server, requires routes and models. Loads everything and begins listening for events.   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - config/ - configuration information configuration/environment variables  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - data/ - seed data loaded each time the application starts  
+**The structure of application**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - app.js - starting point for the application that loads everything and begins listening for events.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Seed data/ - seed data loaded each time the application starts  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - models/ - schema descriptions for custom data types  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - routes/ - route definitions for the API  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - views/ - EJS - embedded JavaScript and HTML used to create dynamic pages  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - test/ - test filer for testing the UI and unit test
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - public/ - has the components that can be used in the whole application like images
 
 
  
