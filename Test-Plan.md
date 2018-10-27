@@ -7,14 +7,15 @@
 
 ### Introduction
 
-Describe the purpose of this document, the summary of the goals of this plan, and any constraints you may be facing in the implementation of this test plan
+The test plan is created to communicate the test approach to the members of the team. It includes the objectives, scope, schedule and approach.  This document will clearly identify what are the test deliverable's and what is considered in and out of scope. We have some functionalities which are in progress, we need to complete them first and then test them.
 
 ### References
 
 Include here (at minimum) links to:
 
-* Project description/summary/charter : https://github.com/S530489/GDP_Group1/wiki/Project-Charter
-* Functional Requirements Documentation : https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List
+* [Project Charter](https://github.com/S530489/GDP_Group1/wiki/Project-Charter)
+* [Functional Requirements List](https://github.com/S530489/GDP_Group1/wiki/Functional-Requirements-List)
+* [Problem Statement](https://github.com/S530489/GDP_Group1/wiki/Problem-Statement)
 
 ### Features
 
@@ -32,7 +33,7 @@ Delete this paragraph after you have filled this table in
 | Create event | FR 6,7,10,19,24 |
 | Send mail | FR 14 |
 | Designer pull list | FR 11,13,23 |
-| Performer information | FR 12,21 |
+| Performer information for performers | FR 12,21 |
 
 #### Not to be tested
 
@@ -51,21 +52,16 @@ When you have completed this table, delete this paragraph.
 
 #### Tools
 
-* List
-* your
-* tools
-* here (with links if necessary)
+* Selenium
+* Mocha
+* Chai
 
 #### Methods
 
-* Unit testing (which tools)
-* Other kinds of testing
+* Unit testing (Mocha, Chai)
+* UI (Selenium)
 
 ### Test Deliverables
-
-For this, you may group things by functional requirements or features; whichever is the most logical for you.
-You do not need to fill out who is responsible for each test at this time.  
-As you complete a test (either unit or not), include a link to the test file that 
 
 #### Login
 
@@ -73,42 +69,48 @@ As you complete a test (either unit or not), include a link to the test file tha
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 1      | Allow only the designer to sign up | UI (selenium) | | |
 | FR 2      | System accept designer login credentials | Unit | | |
+| FR 2      | System accept designer login credentials | UI (selenium) | | |
 | FR 3      | Allow the student organizers to sign in  | UI (selenium) | | |
-| FR 8      | Allow the designer to give access codes to the student organizers  | UI (selenium) | | |
-| FR 9      | Don't allow login access to the performers.  | UI (selenium) | | |
-| FR 17      | Create forget password option in login page  | UI (selenium) | | |
-| FR 18      | Allow the designer to sign out | UI (selenium) | | |
+| FR 3      | Allow the student organizers to sign in  | Unit | | |
+| FR 8      | Allow the designer to give access codes to the student organizers  | Unit | | |
+| FR 9      | Don't allow login access to the performers.  | Unit | | |
+| FR 17     | Create forget password option in login page  | UI (selenium) | | |
+| FR 18     | Allow the designer to sign out | UI (selenium) | | |
 
-#### CRUD(create/read/update/delete) operations
+#### CRUD(create/read/update/delete) operations for performers
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 4       | Allow the designer to create/read/update/delete the measurements | Unit | | |
 | FR 4       | Allow the designer to create/read/update/delete the measurements | UI (selenium) | | |
+| FR 5      |  Allow the student organizers to create/read/update/delete the measurements | Unit | | |
 | FR 5      |  Allow the student organizers to create/read/update/delete the measurements | UI (selenium) | | |
 
 #### Create event
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 6       | Allow the designer/student organizers to create an event | UI (selenium) | | |
-| FR 7       | Allow the designer/student organizers to create an event | UI (selenium) | | |
+| FR 6       | Allow the performer to enter their contact information| Unit | | |
+| FR 7       | Allow the designer to create an event by giving the event name, date | UI (selenium) | | |
+| FR 7       | Allow the designer to create an event by giving the event name, date | Unit | | |
 | FR 10       | Allow the designer/student organizers to create an event | UI (selenium) | | |
-| FR 19       | Allow the designer/student organizers to create an event | UI (selenium) | | |
-| FR 24       | Allow the designer/student organizers to create an event | UI (selenium) | | |
+| FR 19       | Display the list of projects with pictures/text.| UI (selenium) | | |
+| FR 24       | Provide instructions to get into the designers office in contact page of designer | UI (selenium) | | |
 
 #### Send mail
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 14       | Mail the personal info form to the performers | UI (selenium) | | |
+| FR 14       | Mail the personal info form to the performers | Unit | | |
+| FR 14       | Mail the personal info form to the performers | UI (Selenium) | | |
 
 #### Designer pull list
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 11       | Provide a designer pull list | UI (selenium) | | |
-| FR 13       | Allow the designer to assign the material to a role by selecting the material from the drop down list based on the play and the designed costume | UI (selenium) | | |
-| FR 23       | Provide a list for the student organizers to check off the items from the designers pull list | UI (selenium) | | |
+| FR 13       | Allow the designer to assign the material to a role by selecting the material from the drop down list based on the play and the designed costume | Unit | | |
+| FR 23       | Provide a list for the student organizers to check off the items from the designers pull list | Unit | | |
 
 #### Performer information
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 12       | Allow the designer to upload a photo of performer while taking measurements | UI (selenium) | | |
-| FR 21       | Allow the designer/student organizers to take body measurements separately(top & bottom) | UI (selenium) | | |
+| FR 12       | Allow the designer to upload a photo of performer while taking measurements | Unit | | |
+| FR 21       | Allow the designer/student organizers to take body measurements separately(top & bottom) | Unit | | |
