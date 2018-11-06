@@ -30,4 +30,11 @@
 4. Do you want anything else to add in the projects page?
 5. Can we get the various clothing items to be included in the drop-down and the associated sizes with it?
 6. We are planning to add images to the project when it is created?
+
+<a id="clientmeeting5"></a>**Questions for client meeting - 5 :**<br> 
+
+<a id="clientmeeting6"></a>**Questions for client meeting - 6 :**<br> 
+1. Do you want to change the font?  
+2. Are all the fields must in the designer pull list?
+3. Do you think that adding a row in designer pull list directly adds it to the database will be a good idea?
    
