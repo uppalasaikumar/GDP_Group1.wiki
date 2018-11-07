@@ -114,9 +114,10 @@ When you have completed this table, delete this paragraph.
 #### Designer pull list
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 11       | Provide a designer pull list | UI (selenium) | | |
-| FR 13       | Allow the designer to assign the material to a role by selecting the material from the drop down list based on the play and the designed costume | Unit | | |
-| FR 23       | Provide a list for the student organizers to check off the items from the designers pull list | Unit | | |
+| FR 11       | System accepts to add a row in designer pull list only if all the fields are filled | UI (selenium) | | |
+| FR 13       | System allows the designer to assign the material to a role by selecting the material from the drop down list based on the play and the designed costume | Unit | | |
+| FR 11       | System rejects to add a row in designer pull list if any of the fields are empty | UI (selenium) | | |
+| FR 23       | System provide a list for the student organizers to check off the items from the designers pull list | Unit | | |
 
 #### Performer information
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
