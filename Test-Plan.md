@@ -45,6 +45,7 @@ When you have completed this table, delete this paragraph.
 | ------------------- | ------------------------------- | --------- |
 | The system SHOULD provide a measurement chart to the performers to know the sizes of the costume. | FR 16 | Cannot be verified; its just a display of measurement chart |
 | Search any play by month | FR 20 | Cannot be verified; requires correct format of mm/dd/yyyy  |
+| displays the list of projects with pictures/text. | FR 19 | Cannot be verified; just displays the pictures for projects  |
 
 
 ### Approach
@@ -97,11 +98,10 @@ When you have completed this table, delete this paragraph.
 #### Create event
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 6       | Allow the performer to enter their contact information| Unit | | |
-| FR 7       | Allow the designer to create an event by giving the event name, date | UI (selenium) | | |
-| FR 7       | Allow the designer to create an event by giving the event name, date | Unit | | |
-| FR 10       | Allow the designer/student organizers to create an event | UI (selenium) | | |
-| FR 19       | Display the list of projects with pictures/text.| UI (selenium) | | |
+| FR 7       | System accepts the designer to create an event by giving the event name, date | UI (selenium) | | |
+| FR 7       | System rejects the designer to create an event if the event date and the name is not filled | UI (selenium) | | |
+| FR 7       | System allows the designer to create an event by giving the event name, date | Unit | | |
+| FR 10       | System accepts the student organizers to create an event by giving the event name and date| UI (selenium) | | |
 | FR 24       | Provide instructions to get into the designers office in contact page of designer | UI (selenium) | | |
 
 #### Send mail
