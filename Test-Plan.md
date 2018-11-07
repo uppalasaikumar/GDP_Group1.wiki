@@ -43,8 +43,7 @@ When you have completed this table, delete this paragraph.
 
 | Feature description | List of functional requirements | Rationale |
 | ------------------- | ------------------------------- | --------- |
-| Provide Costume Progress to the student managers and designer | FR 25 | Cannot be verified; requires frequent updates  |
-| Allow designer to enter rental information | FR 15 | Cannot be verified; requires additional navigation tab |
+| The system SHOULD provide a measurement chart to the performers to know the sizes of the costume. | FR 16 | Cannot be verified; its just a display of measurement chart |
 | Search any play by month | FR 20 | Cannot be verified; requires correct format of mm/dd/yyyy  |
 
 
@@ -67,15 +66,19 @@ When you have completed this table, delete this paragraph.
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1      | Allow only the designer to sign up | UI (selenium) | | |
-| FR 2      | System accept designer login credentials | Unit | | |
-| FR 2      | System accept designer login credentials | UI (selenium) | | |
-| FR 3      | Allow the student organizers to sign in  | UI (selenium) | | |
-| FR 3      | Allow the student organizers to sign in  | Unit | | |
-| FR 8      | Allow the designer to give access codes to the student organizers  | Unit | | |
-| FR 9      | Don't allow login access to the performers.  | Unit | | |
-| FR 17     | Create forget password option in login page  | UI (selenium) | | |
-| FR 18     | Allow the designer to sign out | UI (selenium) | | |
+| FR 1      | System allows only the designer to sign up if the user enters all the fields| UI (selenium) | | |
+| FR 1      | System rejects the designer registration if the user doesn't enter all the fields| UI (selenium) | | |
+| FR 2      | System accepts the designer's correct login credentials | Unit | | |
+| FR 2      | System rejects the designer with incorrect password | Unit | | |
+| FR 2      | System accepts the designer's correct login credentials and redirect to the performer information page | UI (selenium) | | |
+| FR 3      | System allows the student organizers to sign in by giving valid user id given by the designer | UI (selenium) | | |
+| FR 3      | System allows the student organizers to sign in by giving valid user id given by the password | UI (selenium) | | |
+| FR 3      | System rejects the student organizers to sign in if the user id or password is incorrect | UI (selenium) | | |
+| FR 3      | System authenticates the student organizers who sign in with valid user name and password  | Unit | | |
+| FR 8      | System shall allow the designer to give access codes to the student organizers  | Unit | | |
+| FR 9      | System rejects the login access to the performers.  | Unit | | |
+| FR 17     | System allows the forgot password option only for the registered users. | UI (selenium) | | |
+| FR 18     | System accepts all the logged in users sign out from the webpage. | UI (selenium) | | |
 
 #### CRUD(create/read/update/delete) operations for performers
 
