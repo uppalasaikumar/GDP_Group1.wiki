@@ -121,5 +121,7 @@ When you have completed this table, delete this paragraph.
 #### Performer information
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 12       | Allow the designer to upload a photo of performer while taking measurements | Unit | | |
-| FR 21       | Allow the designer/student organizers to take body measurements separately(top & bottom) | Unit | | |
+| FR 12       | System accepts the designer to upload a photo of performer with a size limit | Unit | | |
+| FR 12       | System rejects the designer to upload a photo of performer if there is no file to upload | UI (selenium) | | |
+| FR 21       | System accepts the designer/student organizers to take all the body measurements separately(top & bottom) | Unit | | |
+| FR 21       | System rejects the designer/student organizers take the body measurements separately if they are not in numeric form or in special characters | Unit | | |
