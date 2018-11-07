@@ -84,10 +84,15 @@ When you have completed this table, delete this paragraph.
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 4       | Allow the designer to create/read/update/delete the measurements | Unit | | |
-| FR 4       | Allow the designer to create/read/update/delete the measurements | UI (selenium) | | |
-| FR 5      |  Allow the student organizers to create/read/update/delete the measurements | Unit | | |
-| FR 5      |  Allow the student organizers to create/read/update/delete the measurements | UI (selenium) | | |
+| FR 4       | System accepts the authenticated designer to review the measurements | UI (selenium) | | |
+| FR 5      |  System accepts the designer to create the measurements only with numeric values | Unit | | |
+| FR 5      |  System rejects the designer to create the measurements if they are not numeric | Unit | | |
+| FR 4       | System accepts the authenticated student organizer to review the measurements | UI (selenium) | | |
+| FR 4       | System rejects the designer to update measurements if the access code doesn't match | UI (selenium) | | |
+| FR 4       | System accepts the designer to update measurements if the access code matches | UI (selenium) | | |
+| FR 5      |  System accepts the student organizers to create the measurements only with numeric values | Unit | | |
+| FR 5      |  System rejects the student organizers to create the measurements if they are not numeric | Unit | | |
+| FR 5      |  System accepts the student organizers to delete the performer by showing an alert message | UI (selenium) | | |
 
 #### Create event
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
