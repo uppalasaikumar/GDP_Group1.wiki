@@ -102,8 +102,9 @@ When you have completed this table, delete this paragraph.
 #### Send mail
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 14       | Mail the personal info form to the performers | Unit | | |
-| FR 14       | Mail the personal info form to the performers | UI (Selenium) | | |
+| FR 14       | System mails the personal info form to the performers who gives the valid email id| UI (Selenium) | | |
+| FR 14       | System do not send a mail of personal info form to the performers if the mail id is not correct | UI (Selenium) | | |
+| FR 14       | System does not sent mail the personal info form to the performers if the net connection fails | Unit | | |
 
 #### Designer pull list
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
