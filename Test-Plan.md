@@ -43,7 +43,7 @@ When you have completed this table, delete this paragraph.
 
 | Feature description | List of functional requirements | Rationale |
 | ------------------- | ------------------------------- | --------- |
-| The system SHOULD provide a measurement chart to the performers to know the sizes of the costume. | FR 16 | Cannot be verified; its just a display of measurement chart |
+| Provide a measurement chart to the performers to know the sizes of the costume. | FR 16 | Cannot be verified; its just a display of measurement chart |
 | Search any play by month | FR 20 | Cannot be verified; requires correct format of mm/dd/yyyy  |
 | displays the list of projects with pictures/text. | FR 19 | Cannot be verified; just displays the pictures for projects  |
 
