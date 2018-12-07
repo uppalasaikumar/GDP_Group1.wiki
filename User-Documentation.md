@@ -1,5 +1,5 @@
 ## The Costume Designing web application:
-This document includes detailed steps to use the web application. Firstly, there are two views for this application and they are the view of designer and the other view for student organizers. The designer have the access to create a new student organizer by giving their email address and a password. The designer can even change the access code that allows you to edit the measurements and project details. The student organizers can do all the operations similar to the designer except resetting the access code and creating a new user for the application. The below two figures that depict the two views.  
+This document includes detailed steps to use the web application. Firstly, there are two views for this application and they are the view of designer and the other view for student organizers. The designer has the access to create a new student organizer by giving their email address and a password. The designer can even change the access code that allows you to edit the measurements and project details. The student organizers can do all the operations similar to the designer except resetting the access code and creating a new user for the application. The below two figures that depict the two views.  
   
 ![screenshot 258](https://user-images.githubusercontent.com/31740161/49625318-b1ea4400-f99a-11e8-91d9-9fea5af42f94.png)  
 **Figure: This is how the page looks when a student organizer logs in**  
@@ -116,4 +116,28 @@ The delete operation can be performed by both designer and student organizer. As
   
   
 **2. Delete a row in Shop pull list:**  
- 
+ The same user interface is used for removing a row from the shop pull list. The row can be deleted for the last minute changes before printing the whole shop pull list. The shop pull list can be even edited by sorting based on play or performer.  
+  
+  
+![screenshot 281](https://user-images.githubusercontent.com/31740161/49663886-ae47d300-fa15-11e8-8065-80912952c7a1.png)  
+  
+  
+  
+**3. Delete a project:**  
+ Similar to the performer and the rows the projects can be selected individually and deleted if they are done. The projects can be sorted based on the deadline for the projects. There is a drop down for the sort option.  
+  
+  
+  
+![screenshot 284](https://user-images.githubusercontent.com/31740161/49664014-33cb8300-fa16-11e8-9470-840c3f0fa223.png)  
+  
+  
+  
+### Search functionality in performer page
+The search functionality works dynamically. When you type any name it starts matching the letters you typed. This would be easy when there are more performers and you need info for a performer immediately.  
+  
+  
+  
+![searchperf](https://user-images.githubusercontent.com/31740161/49664176-b6544280-fa16-11e8-9099-8f60fccdfd94.JPG)  
+  
+  
+  
