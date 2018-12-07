@@ -141,3 +141,7 @@ The search functionality works dynamically. When you type any name it starts mat
   
   
   
+  
+  
+Once you logout of the application you can find the home page again.  
+![screenshot 257](https://user-images.githubusercontent.com/31740161/49664267-ff0bfb80-fa16-11e8-9b85-e1dddaab4bc7.png)    
