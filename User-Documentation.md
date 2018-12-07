@@ -1,5 +1,5 @@
 ## The Costume Designing web application:
-This document includes detailed steps to use the web application. Firstly, there are two views for this application and they are the view for designer and the other view for student organizers. The designer have the access to create a new student organizer by giving their email address and a password. The designer can even change the access code that allows you to edit the measurements and project details. The student organizers can do all the operations similar to the designer except resetting the access code and creating a new user for the application. The below two figures that depict the two views.  
+This document includes detailed steps to use the web application. Firstly, there are two views for this application and they are the view of designer and the other view for student organizers. The designer have the access to create a new student organizer by giving their email address and a password. The designer can even change the access code that allows you to edit the measurements and project details. The student organizers can do all the operations similar to the designer except resetting the access code and creating a new user for the application. The below two figures that depict the two views.  
   
 ![screenshot 258](https://user-images.githubusercontent.com/31740161/49625318-b1ea4400-f99a-11e8-91d9-9fea5af42f94.png)  
 **Figure: This is how the page looks when a student organizer logs in**  
@@ -20,7 +20,24 @@ This functionality is done by the designer only
 ![screenshot 279](https://user-images.githubusercontent.com/31740161/49629272-532ec580-f9ae-11e8-8110-43f646b3f7ae.png)  
   
 ### Fill Measurement form  
-
+* Click on the "Add Performer" button and select the "send form" button. 
+* Enter the email address of the performer to whom the basic information for is to be sent.
+* Once the performer receives the form he/she fills it.  
+This basic information form is regarding the detailed information about the performer's choice and information like a dominant hand, allergies, medications.  
+  
+  
+![screenshot 261](https://user-images.githubusercontent.com/31740161/49632492-8c216700-f9bb-11e8-8e1a-549fde8d6ef2.png)    
+  
+  
+![screenshot 263](https://user-images.githubusercontent.com/31740161/49632521-a65b4500-f9bb-11e8-8448-e4262efaffbd.png)
+  
+  
+![screenshot 264](https://user-images.githubusercontent.com/31740161/49632527-aa876280-f9bb-11e8-81b2-9d2a96cc6602.png)  
+  
+  
+![screenshot 265](https://user-images.githubusercontent.com/31740161/49632531-ae1ae980-f9bb-11e8-80cc-43784754c258.png)  
+  
+  
 ### Take measurements
 The measurements of a performer can be taken by the designer or the student organizers once the performer visits the office.  
 * Click on the "Add Performer" button and select the "Take measurements" button.
@@ -53,6 +70,22 @@ The materials are to be shopped by the student organizers. This list for shoppin
   
   
 ![screenshot 275](https://user-images.githubusercontent.com/31740161/49631809-19af8780-f9b9-11e8-80cb-9dd8ac02036c.png)  
+  
+  
+### Create event
+The projects can be created by giving some images, deadline for the play, organizers and add the performers in the project page itself. The performrs can be selected from the dropdown list provided in the projects page.
+* Go to the "Projects" tab and click on the "Add project" button to add a new project.
+* Fill all the details regarding the project and save the project.
+* By clicking on each of the project you can view the project details and if you want to edit the details you need to type the access code.  
+  
+   
+![screenshot 268](https://user-images.githubusercontent.com/31740161/49633305-84af8d00-f9be-11e8-867a-d393ac2790f5.png)  
+  
+  
+![screenshot 271](https://user-images.githubusercontent.com/31740161/49633320-8d07c800-f9be-11e8-936f-cf80eebf678d.png)  
+  
+  
+![screenshot 272](https://user-images.githubusercontent.com/31740161/49633328-93963f80-f9be-11e8-8f8c-2bce67236abe.png)  
   
   
 
