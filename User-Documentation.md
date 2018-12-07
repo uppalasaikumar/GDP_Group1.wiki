@@ -69,14 +69,14 @@ The materials are to be shopped by the student organizers. This list for shoppin
 * A pdf is generated so that it reduces the paper work.  
   
   
-![screenshot 275](https://user-images.githubusercontent.com/31740161/49631809-19af8780-f9b9-11e8-80cb-9dd8ac02036c.png)  
+![screenshot 275](https://user-images.githubusercontent.com/31740161/49662145-b0f3f980-fa10-11e8-9447-33ccf3def09c.png)  
   
   
 ### Create event
 The projects can be created by giving some images, deadline for the play, organizers and add the performers in the project page itself. The performrs can be selected from the dropdown list provided in the projects page.
 * Go to the "Projects" tab and click on the "Add project" button to add a new project.
 * Fill all the details regarding the project and save the project.
-* By clicking on each of the project you can view the project details and if you want to edit the details you need to type the access code.  
+* By clicking on each of the projects you can view the project details and if you want to edit the details you need to type the access code.  
   
    
 ![screenshot 268](https://user-images.githubusercontent.com/31740161/49633305-84af8d00-f9be-11e8-867a-d393ac2790f5.png)  
@@ -88,6 +88,32 @@ The projects can be created by giving some images, deadline for the play, organi
 ![screenshot 272](https://user-images.githubusercontent.com/31740161/49633328-93963f80-f9be-11e8-8f8c-2bce67236abe.png)  
   
   
-
+### Reset Access Code
+This is the functionality that the designer uses to change the access code that is to modify the measurements. The designer can reset the access code whenever she thinks that it is not secure. This Access code tab is only visible to the designer so that she only has the rights to change the access code and tell the trusted student organizers.  
   
-
+![screenshot 277](https://user-images.githubusercontent.com/31740161/49662400-573fff00-fa11-11e8-9be6-071797e1673c.png)
+  
+  
+  
+![screenshot 278](https://user-images.githubusercontent.com/31740161/49662409-5e670d00-fa11-11e8-8390-16a5ebb362e0.png)
+  
+  
+  
+### Delete operation on performer, designer pull list and projects
+The delete operation can be performed by both designer and student organizer. As it is an option where the data cannot be retrieved back there are prompt messags to warn before the object is deleted. So the designer needs to think twice before she deletes the performer or the play.  
+**1. Delete performer:**  
+ There is a "remove" button besides the performer table. By clicking the button there are few cross marks besides each of the performer. You can delete the performer you want. And after deleting the performer you can click on the remove button again so that the cross marks are disabled. Since the performers may be acting in more than one play the prompt is generated n such a way that it gives a message that the performer acts in certain plays so you cannot delete the performer without deleting them from the play. This functionality is added because there may be sometimes that the designer may delete the performer without remembering that he is acting in more than one play. So once the performer is deleted from all the plays he/she can be deleted completely from the table.  
+  
+   
+  
+  
+![rem](https://user-images.githubusercontent.com/31740161/49663563-bd7a5100-fa14-11e8-8058-01fdc8397d6c.JPG)  
+  
+  
+  
+![screenshot 280](https://user-images.githubusercontent.com/31740161/49663585-c9fea980-fa14-11e8-8fb3-9a80f4414587.png)  
+  
+  
+  
+**2. Delete a row in Shop pull list:**  
+ 
