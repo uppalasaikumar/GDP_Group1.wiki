@@ -43,3 +43,4 @@
 * [Developer Document](https://github.com/S530489/GDP_Group1/wiki/Developer-Documentation)
 * [Test Plan](https://github.com/S530489/GDP_Group1/wiki/Test-Plan)
 * [User Documentation](https://github.com/S530489/GDP_Group1/wiki/User-Documentation)
+* [Deployment Documentation](https://github.com/S530489/GDP_Group1/wiki/Deployment-Documention)
